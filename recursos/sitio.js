@@ -189,7 +189,7 @@
     var cartas = l.grupos.map(function (g) {
       var filas = g.tratamientos.filter(function (t) { return t.visible; }).map(function (t) {
         return '<li><div class="renglon"><h3>' + esc(t.nombre) + "</h3><i></i>" + (t.precio ? "<b>" + esc(t.precio) + "</b>" : "") +
-          '<a href="' + wa(c, (l.prefijoMensaje || "") + t.nombre) + '" target="_blank" rel="noopener" aria-label="Preguntar por WhatsApp sobre ' + esc(t.nombre) + '">Preguntar</a></div>' +
+          '<a href="' + wa(c, (g.prefijoMensaje || l.prefijoMensaje || "") + t.nombre) + '" target="_blank" rel="noopener" aria-label="Preguntar por WhatsApp sobre ' + esc(t.nombre) + '">Preguntar</a></div>' +
           (t.descripcion ? "<p>" + esc(t.descripcion) + "</p>" : "") + detalleDe(t) + "</li>";
       }).join("");
       return filas ? '<section class="carta aparece">' + HOJITA + "<h2>" + esc(g.nombre) + "</h2><ul>" + filas + "</ul>" + (g.nota ? '<p class="carta-nota">' + esc(g.nota) + "</p>" : "") + "</section>" : "";

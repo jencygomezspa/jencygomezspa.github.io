@@ -530,7 +530,7 @@
       "nombre": "Corporales",
       "nombreLargo": "Tratamientos corporales",
       "visible": true,
-      "resumen": "Reductores, glúteos, celulitis, post operatorio, masaje relajante y sueroterapia.",
+      "resumen": "Reductores, glúteos, celulitis, post operatorio, masaje relajante, sueroterapia y depilación láser.",
       "titulo": "Te ayudamos a reducir, tonificar y",
       "tituloFirma": "moldear tu cuerpo",
       "entrada": "Ven y juntas escogemos el tratamiento más indicado para ti.",
@@ -757,6 +757,146 @@
               "visible": true
             }
           ]
+        },
+        {
+          "nombre": "Depilación láser Diodo",
+          "nota": "Si cancelan el total del paquete de 10 sesiones te damos un 50% de descuento.",
+          "prefijoMensaje": "depilación láser Diodo en ",
+          "tratamientos": [
+            {
+              "nombre": "Cómo funciona la depilación láser",
+              "descripcion": "",
+              "precio": "",
+              "visible": true,
+              "explicacion": "El láser emite una luz que es absorbida por el pigmento del vello. La energía del haz de luz se convierte en calor, quemando la matriz del vello. Esto hace que el vello se vuelva más delgado y deje de crecer.",
+              "detalle": [
+                {
+                  "titulo": "Beneficios",
+                  "items": [
+                    "Eliminar hasta el 90% del vello después de entre 8 y 10 sesiones.",
+                    "Rápida y segura.",
+                    "No duele.",
+                    "Combate la foliculitis.",
+                    "Mejorar la apariencia de la piel.",
+                    "Estimular la producción de colágeno."
+                  ]
+                },
+                {
+                  "titulo": "Recomendaciones posteriores",
+                  "items": [
+                    "Hidratar regularmente.",
+                    "No exponerse / protegerse del sol directo 4 días.",
+                    "Respetar el intervalo entre sesiones.",
+                    "No aplicar desodorantes o lociones después de la sesión.",
+                    "No aplicar despigmentantes hasta 2 semanas después."
+                  ]
+                },
+                {
+                  "titulo": "Forma de pago",
+                  "items": [
+                    "Cada sesión.",
+                    "50% de descuento si cancelas el paquete de 10 sesiones."
+                  ]
+                }
+              ]
+            },
+            {
+              "nombre": "Axilas",
+              "descripcion": "",
+              "precio": "$ 60.000",
+              "visible": true
+            },
+            {
+              "nombre": "Bikini parcial",
+              "descripcion": "",
+              "precio": "$ 60.000",
+              "visible": true
+            },
+            {
+              "nombre": "Bikini total",
+              "descripcion": "",
+              "precio": "$ 80.000",
+              "visible": true
+            },
+            {
+              "nombre": "Aureola",
+              "descripcion": "",
+              "precio": "$ 45.000",
+              "visible": true
+            },
+            {
+              "nombre": "Brazo",
+              "descripcion": "",
+              "precio": "$ 100.000",
+              "visible": true
+            },
+            {
+              "nombre": "Bigote",
+              "descripcion": "",
+              "precio": "$ 45.000",
+              "visible": true
+            },
+            {
+              "nombre": "Mentón",
+              "descripcion": "",
+              "precio": "$ 45.000",
+              "visible": true
+            },
+            {
+              "nombre": "Patilla",
+              "descripcion": "",
+              "precio": "$ 45.000",
+              "visible": true
+            },
+            {
+              "nombre": "Rostro",
+              "descripcion": "",
+              "precio": "$ 120.000",
+              "visible": true
+            },
+            {
+              "nombre": "Pecho",
+              "descripcion": "",
+              "precio": "$ 90.000",
+              "visible": true
+            },
+            {
+              "nombre": "Media pierna",
+              "descripcion": "",
+              "precio": "$ 100.000",
+              "visible": true
+            },
+            {
+              "nombre": "Pierna completa",
+              "descripcion": "",
+              "precio": "$ 150.000",
+              "visible": true
+            },
+            {
+              "nombre": "Espalda",
+              "descripcion": "",
+              "precio": "$ 110.000",
+              "visible": true
+            },
+            {
+              "nombre": "Media espalda",
+              "descripcion": "",
+              "precio": "$ 90.000",
+              "visible": true
+            },
+            {
+              "nombre": "Glúteos",
+              "descripcion": "",
+              "precio": "$ 100.000",
+              "visible": true
+            },
+            {
+              "nombre": "Abdomen",
+              "descripcion": "",
+              "precio": "$ 80.000",
+              "visible": true
+            }
+          ]
         }
       ]
     },
@@ -764,7 +904,7 @@
       "id": "depilacion-laser",
       "nombre": "Depilación láser",
       "nombreLargo": "Depilación con láser",
-      "visible": true,
+      "visible": false,
       "resumen": "Pregunta por este servicio en tu cita de valoración.",
       "titulo": "Depilación",
       "tituloFirma": "con láser",
