@@ -1,2 +1,2 @@
-/* Llena estos datos al crear el repositorio. */
-window.PANEL_CONFIG = { propietario: "mauriciocantor-rgb", repositorio: "jency-gomez-spa", rama: "main" };
+/* Datos del repositorio que usa el panel. */
+window.PANEL_CONFIG = { propietario: "jencygomezspa", repositorio: "jencygomezspa.github.io", rama: "main" };
