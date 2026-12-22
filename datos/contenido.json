@@ -58,11 +58,6 @@
       "alt": "Limpieza facial profunda. Hidrodermoabrasión y dermapen. Renueva tu piel desde el interior. Incluye: Higienización, Exfoliación, Mascarilla desincrustante, Vapor ozono, Extracción de puntos negros, Microdermoabrasión, Hidrodermoabrasión, Alta frecuencia, Radiofrecuencia, Ultrasonido, Principio activo, Microneedling con dermapen, Mascarilla según tipo de piel, Cabina fototerapia, Crioterapia. Inversión: $170.000. Agenda tu cita: 312 669 9459."
     },
     {
-      "imagen": "recursos/fotos/pieza-b-f5b-dermapen-360.jpg",
-      "nombre": "Dermapen 360° (renovación y rejuvenecimiento facial)",
-      "alt": "Renovación facial. Dermapen 360°. Renovación y rejuvenecimiento facial. Micropunción controlada. Principios activos de alta gama. Protocolo según tu piel. Inversión: $170.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
-    },
-    {
       "imagen": "recursos/fotos/pieza-b-f5c-prp-facial.jpg",
       "nombre": "Plasma rico en plaquetas (facial)",
       "alt": "Tratamiento facial. Plasma rico en plaquetas facial. Tu propia sangre estimula la regeneración celular. Estimula colágeno y elastina. Mejora textura y luminosidad. Biocompatible: bajo riesgo de alergias. Inversión: $170.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
@@ -73,24 +68,9 @@
       "alt": "Tratamiento capilar. Plasma rico en plaquetas capilar. Estimula los folículos y frena la caída del cabello. Estimula los folículos pilosos. Mínimamente invasivo. Con tu propia sangre. Inversión: $100.000. Agenda tu cita: 312 669 9459."
     },
     {
-      "imagen": "recursos/fotos/pieza-b-f6-exosomas.jpg",
-      "nombre": "Terapia regenerativa con exosomas",
-      "alt": "Tratamiento facial. Terapia regenerativa con exosomas. La vanguardia en rejuvenecimiento celular. Regenera y revitaliza la piel. Mejora la firmeza y elasticidad. Aporta luminosidad y frescura. Piel más joven, sana y uniforme. Inversión: $200.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
-    },
-    {
-      "imagen": "recursos/fotos/pieza-b-f6b-pdrn.jpg",
-      "nombre": "Revitalización celular profunda (PDRN)",
-      "alt": "PDRN. Revitalización celular profunda. El secreto coreano para una piel más joven, firme y luminosa. Repara tejidos dañados. Estimula la regeneración profunda. Devuelve la vitalidad natural. Inversión: $200.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
-    },
-    {
-      "imagen": "recursos/fotos/pieza-b-f6c-pink-glow.jpg",
-      "nombre": "Pink Glow Radiance",
-      "alt": "Tratamiento facial. Pink Glow radiance. Luminosidad y revitalización facial. Hidrata en profundidad. Atenúa manchas y unifica el tono. Efecto glow natural inmediato. Inversión: $200.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
-    },
-    {
-      "imagen": "recursos/fotos/pieza-b-f6d-circadia.jpg",
-      "nombre": "Revitalización dérmica (Circadia)",
-      "alt": "Circadia. Revitalización dérmica. Tu piel puede verse más luminosa, uniforme y saludable. 60 minutos de cuidado personalizado. Ayuda a unificar el tono. Mejora apariencia y textura. Inversión: $200.000. Incluye productos postratamiento. Agenda tu cita: 312 669 9459."
+      "imagen": "recursos/fotos/pieza-b-f5b-dermapen-360.jpg",
+      "nombre": "Dermapen 360° (renovación y rejuvenecimiento facial)",
+      "alt": "Renovación facial. Dermapen 360°. Renovación y rejuvenecimiento facial. Micropunción controlada. Principios activos de alta gama. Protocolo según tu piel. Inversión: $170.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
     },
     {
       "imagen": "recursos/fotos/pieza-b-f6e-lhala-peel.jpg",
@@ -108,9 +88,53 @@
       "alt": "Rejuvenecimiento facial. Terapia láminas de oro. Lujo antiedad con oro de 24k certificado. Estimula el colágeno. Luminosidad y detox. Láminas de oro certificadas. Inversión: $200.000. Incluye limpieza facial. Agenda tu cita: 312 669 9459."
     },
     {
+      "imagen": "recursos/fotos/pieza-b-f6-exosomas.jpg",
+      "nombre": "Terapia regenerativa con exosomas",
+      "alt": "Tratamiento facial. Terapia regenerativa con exosomas. La vanguardia en rejuvenecimiento celular. Regenera y revitaliza la piel. Mejora la firmeza y elasticidad. Aporta luminosidad y frescura. Piel más joven, sana y uniforme. Inversión: $200.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f5e-hidratacion-dermapen.jpg",
+      "nombre": "Hidratación y tonificación con dermapen",
+      "alt": "Hidratación y tonificación. Con microdermoabrasión y principio activo para tu piel. Incluye: Higienización, Exfoliación, Microdermoabrasión, Mascarilla descongestiva, Principio activo, Cabina fototerapia, Crioterapia. Inversión: $130.000. Agenda tu cita: 312 669 9459.",
+      "servicio": null
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f5f-hollywood-peel.jpg",
+      "nombre": "Hollywood Peel",
+      "alt": "Hollywood Peel. Peeling de carbón activo con láser Nd:YAG no invasivo. Reduce poros, controla el acné y minimiza manchas. Estimula el colágeno. Incluye limpieza facial. Inversión: $130.000. Agenda tu cita: 312 669 9459.",
+      "servicio": null
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f6b-pdrn.jpg",
+      "nombre": "Revitalización celular profunda (PDRN)",
+      "alt": "PDRN. Revitalización celular profunda. El secreto coreano para una piel más joven, firme y luminosa. Repara tejidos dañados. Estimula la regeneración profunda. Devuelve la vitalidad natural. Inversión: $200.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f6c-pink-glow.jpg",
+      "nombre": "Pink Glow Radiance",
+      "alt": "Tratamiento facial. Pink Glow radiance. Luminosidad y revitalización facial. Hidrata en profundidad. Atenúa manchas y unifica el tono. Efecto glow natural inmediato. Inversión: $200.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f6d-circadia.jpg",
+      "nombre": "Revitalización dérmica (Circadia)",
+      "alt": "Circadia. Revitalización dérmica. Tu piel puede verse más luminosa, uniforme y saludable. 60 minutos de cuidado personalizado. Ayuda a unificar el tono. Mejora apariencia y textura. Inversión: $200.000. Incluye productos postratamiento. Agenda tu cita: 312 669 9459."
+    },
+    {
       "imagen": "recursos/fotos/pieza-b-f6h-tensaface.jpg",
       "nombre": "Tensaface",
       "alt": "No invasivo. Tensaface efecto lifting. Ampolla no inyectada para flacidez y líneas de expresión. Reafirma y mejora la elasticidad. Estimula colágeno y elastina. Piel más firme y luminosa. 1 sesión: $120.000. 3 sesiones $300.000 · 5 sesiones $430.000. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f6j-hydralifting.jpg",
+      "nombre": "Hydralifting facial (4 sesiones)",
+      "alt": "Hydralifting facial. Mejora las líneas de expresión, tensa e hidrata la piel. Incluye: Limpieza facial profunda, Microneedling con dermapen, Principio activo, Cabina fototerapia. Inversión por 4 sesiones: $500.000. Agenda tu cita: 312 669 9459.",
+      "servicio": null
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f6k-lipopapada.jpg",
+      "nombre": "Lipopapada enzimática (10 sesiones)",
+      "alt": "Lipopapada enzimática. No quirúrgico: microinyecciones de enzimas lipolíticas en la papada. Reduce la grasa localizada, remodela el rostro y define el contorno. Inversión por 10 sesiones: $700.000. Agenda tu cita: 312 669 9459.",
+      "servicio": null
     },
     {
       "imagen": "recursos/fotos/pieza-b-f6i-cejas-impacto.jpg",
