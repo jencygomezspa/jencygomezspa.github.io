@@ -438,3 +438,15 @@ form.cita .diseno{display:block}
 .bc-slide .bono-tarjeta{box-shadow:0 8px 18px rgba(70,56,48,.15)!important}
 
 .carta .hojita.icono-linea{width:60px;height:78px;margin-bottom:.5rem}
+
+/* Menos espacio en blanco (22-dic) */
+.seccion{padding:clamp(2.5rem,5vw,4rem) 0}
+.valoracion{padding:clamp(3rem,6vw,4.5rem) 0}
+.cierre{padding:clamp(3rem,6vw,4.25rem) 0}
+.titular{padding:clamp(2.5rem,5vw,4rem) 0 clamp(1.25rem,3vw,2rem)}
+.portada{padding:clamp(2.5rem,5vw,4rem) 0 clamp(2.5rem,5vw,4rem)}
+.arcos{margin-top:2rem}
+.pie{padding:3rem 0 4.5rem}
+.pie-legal{margin-top:1.5rem}
+.carta{margin-bottom:clamp(1.8rem,3.5vw,2.6rem)}
+@media (min-width:1100px){.carta{max-width:1120px;padding:clamp(1.8rem,3vw,2.6rem) clamp(2rem,4vw,3.2rem)}.carta>ul{display:grid;grid-template-columns:1fr 1fr;column-gap:3.2rem;align-items:start}}
