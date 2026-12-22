@@ -58,6 +58,8 @@
     '<g fill="#b89447" stroke="none"><circle cx="20" cy="42" r="1.7"/><circle cx="11" cy="58" r=".9"/><circle cx="35" cy="22" r="1"/><circle cx="180" cy="158" r="1.7"/><circle cx="189" cy="143" r=".9"/><circle cx="165" cy="178" r="1"/></g>' +
     '<g transform="translate(164 40) rotate(28) scale(.62)" stroke-width="1.5">' + RAMA + "</g></svg></div>";
   var HOJITA = '<svg class="hojita" viewBox="-20 -100 90 105" aria-hidden="true" stroke="currentColor" stroke-width="2.4">' + RAMA + "</svg>";
+  var ROSTRO = '<svg class="hojita icono-linea" viewBox="12 4 42 54" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23.5 22C22.5 33 24 41 32 47C40 41 41.5 33 40.5 22"/><path d="M21 31C17 14 27 6 35 7.5C45 9 48 19 44 30C42.5 35 44 40 49 44"/><path d="M24 21C30 20 35 15 36 10C37 15 39 19 41 21"/><path d="M26.5 29.5q2.4 1.6 4.6 0M33 29.5q2.3 1.6 4.6 0"/><path d="M32 31c0 2.5-.4 4-1.6 5h2.6"/><path d="M29 40q3 1.8 6 0"/><path d="M28 46v8M36 46v8"/></svg>';
+  var CUERPO = '<svg class="hojita icono-linea" viewBox="14 2 36 60" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="9.5" r="4.6"/><path d="M35.5 6.5c2.5-1.5 4.5 0 4 2.5c-.4 2-2.4 2.4-3.6 1.6"/><path d="M30.3 14v3c-2 1.4-6 1.6-8.2 3.4c-1.4 1.2-1.6 3.6-1.6 6"/><path d="M33.7 14v3c2 1.4 6 1.6 8.2 3.4c1.4 1.2 1.6 3.6 1.6 6"/><path d="M24 22c.4 3 .6 5 2.4 6.4"/><path d="M40 22c-.4 3-.6 5-2.4 6.4"/><path d="M26.6 28.6c.6 3-.4 5.6-1.8 8c-1.8 3-2.6 6-2.2 9c.4 3.4 2 6.6 2.6 9.4c.4 1.8.2 3.6 0 5"/><path d="M37.4 28.6c-.6 3 .4 5.6 1.8 8c1.8 3 2.6 6 2.2 9c-.4 3.4-2 6.6-2.6 9.4c-.4 1.8-.2 3.6 0 5"/><path d="M32 44v15"/><circle cx="32" cy="35.5" r=".7" fill="currentColor"/></svg>';
 
   /* Carrusel de piezas gráficas: se muestran completas, sin recortar, y se amplían al tocarlas */
   /* Carruseles: piezas gráficas completas (se amplían al tocarlas) o, si no hay imagen, tarjetas de texto */
@@ -335,7 +337,7 @@
           '<a href="' + wa(c, (g.prefijoMensaje || l.prefijoMensaje || "") + t.nombre) + '" target="_blank" rel="noopener" aria-label="Preguntar por WhatsApp sobre ' + esc(t.nombre) + '">Preguntar</a></div>' +
           (t.descripcion ? "<p>" + esc(t.descripcion) + "</p>" : "") + detalleDe(t) + "</li>";
       }).join("");
-      return filas ? '<section class="carta aparece">' + HOJITA + "<h2>" + esc(g.nombre) + "</h2><ul>" + filas + "</ul>" + (g.nota ? '<p class="carta-nota">' + esc(g.nota) + "</p>" : "") + "</section>" : "";
+      return filas ? '<section class="carta aparece">' + (l.id === "faciales" ? ROSTRO : l.id === "corporales" ? CUERPO : HOJITA) + "<h2>" + esc(g.nombre) + "</h2><ul>" + filas + "</ul>" + (g.nota ? '<p class="carta-nota">' + esc(g.nota) + "</p>" : "") + "</section>" : "";
     }).join("");
     var bloques = l.bloques ? '<div class="info-bloques aparece">' + l.bloques.map(function (b) {
       return '<section class="info-bloque"><h2>' + esc(b.titulo) + "</h2>" + (b.texto ? "<p>" + esc(b.texto) + "</p>" : "") +

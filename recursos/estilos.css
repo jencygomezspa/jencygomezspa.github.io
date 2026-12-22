@@ -436,3 +436,5 @@ form.cita .diseno{display:block}
 .pie .envoltura.pie-legal{display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem 2.2rem;text-align:center}
 .pie-legal .visitas{display:none!important}
 .bc-slide .bono-tarjeta{box-shadow:0 8px 18px rgba(70,56,48,.15)!important}
+
+.carta .hojita.icono-linea{width:58px;height:74px;margin-bottom:.5rem;stroke-width:1.4}
