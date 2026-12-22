@@ -1173,7 +1173,11 @@
       ],
       "prefijoMensaje": "depilación láser Diodo en ",
       "imagen": "recursos/fotos/linea-depilacion-laser.jpg",
-      "imagenAlt": "Sesión de depilación con láser Diodo en la zona bikini"
+      "imagenAlt": "Sesión de depilación con láser Diodo en la zona bikini",
+      "circulo": {
+        "pagina": "corporales",
+        "ancla": "t-como-funciona-la-depilacion-laser"
+      }
     }
   ],
   "privacidad": {

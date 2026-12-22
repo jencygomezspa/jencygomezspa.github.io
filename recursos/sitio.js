@@ -288,9 +288,10 @@
 
   function inicio(c) {
     var i = c.inicio;
-    var arcos = c.lineas.filter(function (l) { return l.visible; }).map(function (l) {
-      if (l.imagen) return '<a class="arco con-foto" href="' + rutaPagina(l.id) + '"><span class="medallon-linea">' + ARO_ABIERTO + '<img src="' + esc(foto(l.imagen)) + '" alt="' + esc(l.imagenAlt || "") + '" loading="lazy">' + HOJITA + "</span><h3>" + esc(l.nombre) + "</h3><p>" + esc(l.resumen) + "</p><span class=\"ver\">Ver más</span></a>";
-      return '<a class="arco" href="' + rutaPagina(l.id) + '"><span class="medallon-linea">' + ARO_ABIERTO + HOJITA + "<h3>" + esc(l.nombre) + "</h3></span><p>" + esc(l.resumen) + "</p><span class=\"ver\">Ver más</span></a>";
+    var arcos = c.lineas.filter(function (l) { return l.visible || l.circulo; }).map(function (l) {
+      var destino = l.visible ? rutaPagina(l.id) : rutaAncla(l.circulo.pagina, l.circulo.ancla);
+      if (l.imagen) return '<a class="arco con-foto" href="' + destino + '"><span class="medallon-linea">' + ARO_ABIERTO + '<img src="' + esc(foto(l.imagen)) + '" alt="' + esc(l.imagenAlt || "") + '" loading="lazy">' + HOJITA + "</span><h3>" + esc(l.nombre) + "</h3><p>" + esc(l.resumen) + "</p><span class=\"ver\">Ver más</span></a>";
+      return '<a class="arco" href="' + destino + '"><span class="medallon-linea">' + ARO_ABIERTO + HOJITA + "<h3>" + esc(l.nombre) + "</h3></span><p>" + esc(l.resumen) + "</p><span class=\"ver\">Ver más</span></a>";
     }).join("");
     var arcosSec = '<section class="seccion centrado aparece"><div class="envoltura"><span class="versalitas">Lo que hacemos</span><div class="arcos">' + arcos + "</div></div></section>";
     return '<section class="portada">' + PINCELADA + '<div class="envoltura"><div>' +
