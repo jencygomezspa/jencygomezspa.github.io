@@ -105,7 +105,7 @@
     window.scrollTo(0, 0);
   }
   function ir(p) { pantalla = p; dibujar(); }
-  function dibujar() { ({ inicio: pInicio, testimonios: pTestimonios, piezas: pPiezas, promo: pPromo, tratamientos: pTratamientos, contacto: pContacto, textos: pTextos, fotos: pFotos, versiones: pVersiones })[pantalla](); }
+  function dibujar() { ({ inicio: pInicio, tienda: pTienda, testimonios: pTestimonios, piezas: pPiezas, corporal: pCorporal, promo: pPromo, bono: pBono, tratamientos: pTratamientos, contacto: pContacto, textos: pTextos, fotos: pFotos, versiones: pVersiones })[pantalla](); }
 
   function obtener(ruta) { return ruta.split(".").reduce(function (o, k) { return o[k]; }, datos); }
   function poner(ruta, v) { var p = ruta.split("."), u = p.pop(); p.reduce(function (o, k) { return o[k]; }, datos)[u] = v; cambio(); }
@@ -123,16 +123,21 @@
 
   function pInicio() {
     var op2 = [["piezas", "Carrusel de tratamientos", datos.piezas.length + " piezas gráficas"],
+      ["corporal", "Carrusel corporal", (datos.piezasCorporales ? datos.piezasCorporales.lista.length : 0) + " tratamientos"],
       ["testimonios", "Testimonios de Google", datos.testimonios.activa ? datos.testimonios.lista.length + " testimonios" : "Ocultos"],
+      ["tienda", "Tienda", datos.tienda ? (datos.tienda.activa ? datos.tienda.productos.length + " productos" : "Oculta") : "Sin configurar"],
       ["promo", "Promoción", datos.promocion.activa ? "Activa ahora" : "Ninguna activa"],
+      ["bono", "Bono regalo", datos.bono && datos.bono.activo ? "Visible en el inicio" : "Oculto"],
       ["tratamientos", "Tratamientos y precios", "Agregar, cambiar, ocultar o quitar"],
       ["fotos", "Fotos", "Cambiar tu foto y la del spa"],
       ["contacto", "Horario y contacto", "Teléfono, dirección y redes"],
       ["textos", "Textos de la página", "Lo que se lee en el inicio"],
       ["versiones", "Versiones anteriores", "Volver a como estaba antes"]];
+    var pv = datos.privacidad || {};
+    var faltaPol = !pv.responsableNombre || !pv.responsableDocumento || !pv.vigenciaDesde ? '<div class="panel-pendiente"><b>Por completar:</b> en «Horario y contacto», el nombre, el documento del responsable y la fecha de vigencia de la política de privacidad.</div>' : "";
     var laser = datos.lineas.filter(function (l) { return l.id === "depilacion-laser"; })[0];
     var falta = laser && laser.visible && !laser.grupos.length ? '<div class="panel-pendiente"><b>Por completar:</b> la página de depilación láser solo nombra el servicio. Agrega los detalles o escóndela desde «Tratamientos y precios».</div>' : "";
-    marco("Hola, Jency", falta + '<div class="panel-menu">' + op2.map(function (o) {
+    marco("Hola, Jency", faltaPol + falta + '<div class="panel-menu">' + op2.map(function (o) {
       return '<button type="button" data-p="' + o[0] + '"><b>' + esc(o[1]) + "</b><span>" + esc(o[2]) + "</span></button>";
     }).join("") + "</div>");
     el.querySelectorAll("[data-p]").forEach(function (b) { b.onclick = function () { ir(b.dataset.p); }; });
@@ -144,13 +149,12 @@
       return '<div class="panel-tarjeta"><div class="panel-foto">' + mini + '<label><span class="panel-ayuda">Elige la pieza gráfica.</span><br><input type="file" accept="image/*" data-f="' + r + '.imagen"></label></div>' +
         campo("Nombre del tratamiento", r + ".nombre", "text", "Es el que llega en el mensaje de WhatsApp.") +
         campo("Texto de la pieza", r + ".alt", "largo", "Copia lo que dice la imagen. Ayuda a personas con discapacidad visual y a Google.") +
-        '<label class="campo">Carrusel<select data-r="' + r + '.linea"><option value="faciales"' + ((d.linea || "faciales") === "faciales" ? " selected" : "") + '>Faciales (inicio)</option><option value="corporales"' + (d.linea === "corporales" ? " selected" : "") + '>Corporales</option></select></label>' +
         '<div class="panel-fila"><button type="button" class="mini" data-m="' + i + ',-1" aria-label="Mover antes">↑</button><button type="button" class="mini" data-m="' + i + ',1" aria-label="Mover después">↓</button>' +
         '<button type="button" class="mini peligro" data-q="' + i + '">Quitar</button></div></div>';
     }).join("");
     marco("Carrusel de tratamientos", '<p class="panel-ayuda">Las piezas se muestran completas, sin recortar. Una pieza sin imagen no sale en la página.</p>' + filas + '<button type="button" id="mas">+ Agregar pieza</button>', true);
     enlazarCampos();
-    el.querySelector("#mas").onclick = function () { datos.piezas.push({ imagen: "", nombre: "Nuevo tratamiento", alt: "", linea: "faciales" }); cambio(); dibujar(); };
+    el.querySelector("#mas").onclick = function () { datos.piezas.push({ imagen: "", nombre: "Nuevo tratamiento", alt: "" }); cambio(); dibujar(); };
     el.querySelectorAll("[data-m]").forEach(function (b) { b.onclick = function () {
       var p = b.dataset.m.split(",").map(Number), j = p[0] + p[1], l = datos.piezas;
       if (j < 0 || j >= l.length) return;
@@ -159,6 +163,71 @@
     el.querySelectorAll("[data-q]").forEach(function (b) { b.onclick = function () {
       var i = +b.dataset.q, t = datos.piezas.splice(i, 1)[0]; cambio(); dibujar();
       aviso("Quitaste «" + t.nombre + "».", "Deshacer", function () { datos.piezas.splice(i, 0, t); cambio(); dibujar(); });
+    }; });
+    el.querySelectorAll("[data-f]").forEach(function (f) { f.onchange = function () { if (f.files[0]) subirFoto(f.files[0], f.dataset.f); }; });
+  }
+  function pCorporal() {
+    var pc = datos.piezasCorporales = datos.piezasCorporales || { activa: true, etiqueta: "Tratamientos", titulo: "Elige tu", firma: "tratamiento corporal", lista: [] };
+    var filas = pc.lista.map(function (d, i) {
+      var r = "piezasCorporales.lista." + i;
+      var mini = d.imagen ? '<img alt="" src="' + esc(verFoto(d.imagen)) + '">' : '<div class="panel-sinfoto">Tarjeta de texto</div>';
+      return '<details class="panel-tarjeta panel-plegable"><summary><b>' + esc(d.nombre) + "</b><span>" + esc(d.precio || "") + "</span></summary>" +
+        '<div class="panel-foto">' + mini + '<label><span class="panel-ayuda">Pieza gráfica (opcional). Sin imagen, se muestra como tarjeta de texto.</span><br><input type="file" accept="image/*" data-f="' + r + '.imagen"></label></div>' +
+        (d.imagen ? '<button type="button" class="mini" data-sinimg="' + i + '">Quitar imagen y volver a la tarjeta</button>' : "") +
+        campo("Nombre del tratamiento", r + ".nombre", "text", "Es el que llega en el mensaje de WhatsApp.") + campo("Texto de la tarjeta", r + ".texto", "largo") + campo("Precio", r + ".precio") +
+        (d.imagen ? campo("Texto de la pieza", r + ".alt", "largo", "Copia lo que dice la imagen.") : "") +
+        '<div class="panel-fila"><button type="button" class="mini" data-m="' + i + ',-1" aria-label="Mover antes">↑</button><button type="button" class="mini" data-m="' + i + ',1" aria-label="Mover después">↓</button>' +
+        '<button type="button" class="mini peligro" data-q="' + i + '">Quitar</button></div></details>';
+    }).join("");
+    marco("Carrusel corporal", '<div class="panel-tarjeta"><label class="panel-interruptor"><input type="checkbox" data-r="piezasCorporales.activa"' + (pc.activa ? " checked" : "") + "> Mostrar el carrusel</label>" +
+      campo("Etiqueta", "piezasCorporales.etiqueta") + campo("Título", "piezasCorporales.titulo") + campo("Título en letra de firma", "piezasCorporales.firma") + "</div>" + filas + '<button type="button" id="mas">+ Agregar tratamiento</button>', true);
+    enlazarCampos();
+    el.querySelector("#mas").onclick = function () { pc.lista.push({ imagen: "", nombre: "Nuevo tratamiento", texto: "", precio: "", alt: "" }); cambio(); dibujar(); };
+    el.querySelectorAll("[data-sinimg]").forEach(function (b) { b.onclick = function () { pc.lista[+b.dataset.sinimg].imagen = ""; cambio(); dibujar(); }; });
+    el.querySelectorAll("[data-m]").forEach(function (b) { b.onclick = function () {
+      var p = b.dataset.m.split(",").map(Number), j = p[0] + p[1], l = pc.lista;
+      if (j < 0 || j >= l.length) return;
+      var t = l[p[0]]; l[p[0]] = l[j]; l[j] = t; cambio(); dibujar();
+    }; });
+    el.querySelectorAll("[data-q]").forEach(function (b) { b.onclick = function () {
+      var i = +b.dataset.q, t = pc.lista.splice(i, 1)[0]; cambio(); dibujar();
+      aviso("Quitaste «" + t.nombre + "».", "Deshacer", function () { pc.lista.splice(i, 0, t); cambio(); dibujar(); });
+    }; });
+    el.querySelectorAll("[data-f]").forEach(function (f) { f.onchange = function () { if (f.files[0]) subirFoto(f.files[0], f.dataset.f); }; });
+  }
+  function pTienda() {
+    var t = datos.tienda;
+    var opciones = function (sel) { return (t.categorias || []).map(function (k) { return '<option' + (k === sel ? " selected" : "") + ">" + esc(k) + "</option>"; }).join(""); };
+    var filas = t.productos.map(function (p, i) {
+      var r = "tienda.productos." + i;
+      var mini = p.imagen ? '<img alt="" src="' + esc(verFoto(p.imagen)) + '">' : '<div class="panel-sinfoto">Sin foto</div>';
+      return '<details class="panel-tarjeta panel-plegable" data-abre="' + r + '"' + (abiertos[r] ? " open" : "") + "><summary><b>" + esc(p.nombre || "Producto sin nombre") + "</b><span>" + (p.agotado ? "Agotado" : esc(p.precio || "")) + "</span></summary>" +
+        '<div class="panel-foto">' + mini + '<label><span class="panel-ayuda">Foto del producto (cuadrada, si es posible).</span><br><input type="file" accept="image/*" data-f="' + r + '.imagen"></label></div>' +
+        campo("Nombre", r + ".nombre") + '<label class="campo">Categoría<select data-r="' + r + '.categoria">' + opciones(p.categoria) + "</select></label>" +
+        campo("Para qué sirve", r + ".descripcion", "largo", "Breve. Evita prometer resultados médicos.") + campo("Presentación (opcional)", r + ".presentacion", "text", "Ejemplo: 30 ml.") + campo("Precio", r + ".precio", "text", "Ejemplo: $45.000") +
+        '<label class="panel-interruptor"><input type="checkbox" data-r="' + r + '.agotado"' + (p.agotado ? " checked" : "") + "> Agotado</label>" +
+        '<label class="panel-interruptor"><input type="checkbox" data-r="' + r + '.visible"' + (p.visible !== false ? " checked" : "") + "> Mostrar en la tienda</label>" +
+        '<div class="panel-fila"><button type="button" class="mini" data-m="' + i + ',-1" aria-label="Mover antes">↑</button><button type="button" class="mini" data-m="' + i + ',1" aria-label="Mover después">↓</button><button type="button" class="mini peligro" data-q="' + i + '">Quitar</button></div></details>';
+    }).join("");
+    marco("Tienda", '<div class="panel-pendiente">Vende solo productos con notificación sanitaria del INVIMA vigente. Antes de abrir la tienda, revisa los términos de compra (más abajo) con tu contador o abogado.</div>' +
+      '<div class="panel-tarjeta"><label class="panel-interruptor"><input type="checkbox" data-r="tienda.activa"' + (t.activa ? " checked" : "") + "> Mostrar la tienda en el menú</label>" +
+      campo("Nombre en el menú", "tienda.nombre") + campo("Título", "tienda.titulo") + campo("Título en letra de firma", "tienda.tituloFirma") + campo("Texto de presentación", "tienda.entrada", "largo") +
+      '<label class="campo">Categorías (una por línea)<textarea data-lista="tienda.categorias">' + esc(t.categorias.join("\n")) + "</textarea></label></div>" +
+      "<h2 style=\"font:500 1.6rem 'Cormorant Garamond',serif\">Productos</h2>" + filas + '<button type="button" id="mas">+ Agregar producto</button>' +
+      '<div class="panel-tarjeta"><h2>Términos de compra</h2>' + campo("Precios", "tienda.precios", "largo") + campo("Pagos", "tienda.pagos", "largo") + campo("Envíos y entregas", "tienda.envios", "largo") + campo("Cambios y devoluciones", "tienda.cambios", "largo") + campo("Vigentes desde", "tienda.vigenciaDesde", "text", "Fecha de publicación.") + "</div>", true);
+    enlazarCampos();
+    el.querySelectorAll("select[data-r]").forEach(function (s) { s.onchange = function () { poner(s.dataset.r, s.value); }; });
+    el.querySelectorAll("[data-lista]").forEach(function (x) { x.oninput = function () { poner(x.dataset.lista, x.value.split("\n").map(function (y) { return y.trim(); }).filter(Boolean)); }; });
+    el.querySelectorAll("[data-abre]").forEach(function (x) { x.ontoggle = function () { abiertos[x.dataset.abre] = x.open; }; });
+    el.querySelector("#mas").onclick = function () { var n = t.productos.length; t.productos.push({ imagen: "", nombre: "Nuevo producto", categoria: t.categorias[0] || "", descripcion: "", presentacion: "", precio: "", agotado: false, visible: true }); abiertos["tienda.productos." + n] = true; cambio(); dibujar(); };
+    el.querySelectorAll("[data-m]").forEach(function (b) { b.onclick = function () {
+      var q = b.dataset.m.split(",").map(Number), j = q[0] + q[1], l = t.productos;
+      if (j < 0 || j >= l.length) return;
+      var x = l[q[0]]; l[q[0]] = l[j]; l[j] = x; cambio(); dibujar();
+    }; });
+    el.querySelectorAll("[data-q]").forEach(function (b) { b.onclick = function () {
+      var i = +b.dataset.q, x = t.productos.splice(i, 1)[0]; cambio(); dibujar();
+      aviso("Quitaste «" + x.nombre + "».", "Deshacer", function () { t.productos.splice(i, 0, x); cambio(); dibujar(); });
     }; });
     el.querySelectorAll("[data-f]").forEach(function (f) { f.onchange = function () { if (f.files[0]) subirFoto(f.files[0], f.dataset.f); }; });
   }
@@ -187,6 +256,19 @@
       aviso("Quitaste el testimonio de " + (v.autora || "esta clienta") + ".", "Deshacer", function () { t.lista.splice(i, 0, v); cambio(); dibujar(); });
     }; });
   }
+  function pBono() {
+    if (!datos.bono) datos.bono = { activo: false, etiqueta: "Bono regalo", titulo: "Regala", tituloFirma: "bienestar", texto: "", montos: [], condiciones: [] };
+    marco("Bono regalo", '<div class="panel-tarjeta"><p class="panel-ayuda">Aparece en el inicio, después de «Lo que hacemos», y en el pie de todas las páginas. El pedido te llega por WhatsApp.</p>' +
+      '<label class="panel-interruptor"><input type="checkbox" data-r="bono.activo"' + (datos.bono.activo ? " checked" : "") + "> Mostrar el bono regalo</label>" +
+      campo("Título", "bono.titulo") + campo("Título en letra de firma", "bono.tituloFirma") + campo("Texto", "bono.texto", "largo") +
+      '<label class="campo">Valores del bono (uno por línea)<textarea data-lista="bono.montos">' + esc((datos.bono.montos || []).join("\n")) + '</textarea><span class="panel-ayuda" style="font-weight:400">Además aparece siempre la opción «Un tratamiento».</span></label>' +
+      '<label class="campo">Condiciones (una por línea)<textarea data-lista="bono.condiciones">' + esc((datos.bono.condiciones || []).join("\n")) + "</textarea></label></div>" +
+      '<div class="panel-tarjeta"><h2>Diseños que puede elegir el cliente</h2>' + (datos.bono.disenos || []).map(function (d, i) {
+        return '<label class="panel-interruptor"><input type="checkbox" data-r="bono.disenos.' + i + '.activo"' + (d.activo !== false ? " checked" : "") + "> " + esc(d.nombre) + "</label>";
+      }).join("") + "</div>", true);
+    enlazarCampos();
+    el.querySelectorAll("[data-lista]").forEach(function (c) { c.oninput = function () { poner(c.dataset.lista, c.value.split("\n").map(function (x) { return x.trim(); }).filter(Boolean)); }; });
+  }
   function pPromo() {
     marco("Promoción", '<div class="panel-tarjeta"><p class="panel-ayuda">Aparece como una franja arriba, en todas las páginas.</p>' +
       '<label class="panel-interruptor"><input type="checkbox" data-r="promocion.activa"' + (datos.promocion.activa ? " checked" : "") + "> Mostrar promoción</label>" +
@@ -197,9 +279,10 @@
     marco("Horario y contacto", '<div class="panel-tarjeta">' + campo("Horario", "contacto.horario") +
       campo("Celular que se muestra", "contacto.telefonoVisible", "tel") +
       campo("Número de WhatsApp", "contacto.whatsapp", "tel", "Con 57 adelante y sin espacios.") +
-      campo("Dirección", "contacto.direccion") + campo("Enlace de Google Maps", "contacto.mapaEnlace", "url", "En Google Maps: Compartir > Copiar enlace.") + campo("Código para insertar el mapa", "contacto.mapaInsertar", "largo", "En Google Maps: Compartir > Insertar un mapa > Copiar HTML.") + campo("Correo", "contacto.correo", "email") +
-      campo("Instagram", "contacto.instagram", "url") + campo("Facebook", "contacto.facebook", "url") + campo("TikTok", "contacto.tiktok", "url") + "</div>", true);
+      campo("Formas de pago", "contacto.pagos", "text", "Si lo dejas vacío, no se muestra.") + '<label class="campo">Tarjetas aceptadas (una por línea)<textarea data-lista="contacto.tarjetas">' + esc((datos.contacto.tarjetas || []).join("\n")) + "</textarea></label>" + campo("Plataforma de pago", "contacto.plataformaPago", "text", "Ejemplo: Bold, Wompi o Mercado Pago.") + campo("Enlace de pago", "contacto.enlacePago", "url", "Pega aquí el enlace que te da tu plataforma. Si lo dejas vacío, no aparece el botón de pago.") + campo("Dirección", "contacto.direccion") + campo("Enlace de Google Maps", "contacto.mapaEnlace", "url", "En Google Maps: Compartir > Copiar enlace.") + campo("Código para insertar el mapa", "contacto.mapaInsertar", "largo", "En Google Maps: Compartir > Insertar un mapa > Copiar HTML.") + campo("Correo", "contacto.correo", "email") +
+      campo("Instagram", "contacto.instagram", "url") + campo("Facebook", "contacto.facebook", "url") + campo("TikTok", "contacto.tiktok", "url") + "</div>" + '<div class="panel-tarjeta"><h2>Contador de visitas</h2><label class="panel-interruptor"><input type="checkbox" data-r="contador.activo"' + (datos.contador && datos.contador.activo ? " checked" : "") + '> Mostrar el contador al pie de la página</label></div>' + '<div class="panel-tarjeta"><h2>Política de privacidad</h2>' + campo("Nombre completo del responsable", "privacidad.responsableNombre", "text", "Nombre de Jency o razón social del negocio.") + campo("Documento del responsable", "privacidad.responsableDocumento", "text", "Por ejemplo: C. C. o NIT y su número.") + campo("Correo para solicitudes de datos", "privacidad.correoSolicitudes", "email") + campo("Vigente desde", "privacidad.vigenciaDesde", "text", "Fecha de publicación, por ejemplo: 1 de diciembre de 2026.") + "</div>", true);
     enlazarCampos();
+    el.querySelectorAll("[data-lista]").forEach(function (c) { c.oninput = function () { poner(c.dataset.lista, c.value.split("\n").map(function (x) { return x.trim(); }).filter(Boolean)); }; });
   }
   function pTextos() {
     marco("Textos de la página", '<div class="panel-tarjeta"><h2>Portada</h2>' + campo("Título", "inicio.titulo") + campo("Título en letra de firma", "inicio.tituloFirma") + campo("Texto", "inicio.entrada", "largo") + "</div>" +
@@ -263,11 +346,14 @@
     return /^data:image\//.test(p) ? p : RAIZ_FOTOS + p;
   }
   function pFotos() {
-    function bloque(t, k, ka) {
-      return '<div class="panel-tarjeta"><h2>' + esc(t) + '</h2><div class="panel-foto"><img alt="" src="' + esc(verFoto(datos.inicio[k])) + '"><label><span class="panel-ayuda">Elige una foto de tu celular.</span><br><input type="file" accept="image/*" data-f="inicio.' + k + '"></label></div>' +
-        campo("¿Qué se ve en la foto?", "inicio." + ka, "text", "Ayuda a personas con discapacidad visual y a Google.") + "</div>";
+    function bloque(t, base, k, ka) {
+      var o = obtener(base);
+      return '<div class="panel-tarjeta"><h2>' + esc(t) + '</h2><div class="panel-foto"><img alt="" src="' + esc(verFoto(o[k] || "")) + '"><label><span class="panel-ayuda">Elige una foto de tu celular.</span><br><input type="file" accept="image/*" data-f="' + base + "." + k + '"></label></div>' +
+        campo("¿Qué se ve en la foto?", base + "." + ka, "text", "Ayuda a personas con discapacidad visual y a Google.") + "</div>";
     }
-    marco("Fotos", '<p class="panel-ayuda">No uses fotos de clientas sin su autorización.</p>' + bloque("Tu foto de portada", "foto", "fotoAlt") + bloque("Foto del spa", "fotoLocal", "fotoLocalAlt"), true);
+    var circulos = datos.lineas.map(function (l, i) { return bloque("Círculo de " + l.nombre, "lineas." + i, "imagen", "imagenAlt"); }).join("");
+    marco("Fotos", '<p class="panel-ayuda">No uses fotos de clientas sin su autorización.</p>' + bloque("Tu foto de portada", "inicio", "foto", "fotoAlt") + bloque("Foto del spa", "inicio", "fotoLocal", "fotoLocalAlt") +
+      '<h2 style="margin:1.4rem 0 .4rem">Círculos de «Lo que hacemos»</h2><p class="panel-ayuda">Funcionan mejor las fotos cuadradas, con lo importante en el centro.</p>' + circulos, true);
     enlazarCampos();
     el.querySelectorAll("[data-f]").forEach(function (i) { i.onchange = function () { if (i.files[0]) subirFoto(i.files[0], i.dataset.f); }; });
   }

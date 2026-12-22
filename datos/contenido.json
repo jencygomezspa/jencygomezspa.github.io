@@ -7,6 +7,15 @@
     "mapaEnlace": "https://www.google.com/maps/place/Jency+G%C3%B3mez+Spa/@4.8373252,-75.6800548,17z/data=!4m6!3m5!1s0x8e38810b17c71b25:0x703cd2f2367ca721!8m2!3d4.8373252!4d-75.6800548!16s%2Fg%2F11jtxzkzmq",
     "mapaInsertar": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d994!2d-75.6800548!3d4.8373252!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e38810b17c71b25%3A0x703cd2f2367ca721!2sJency%20G%C3%B3mez%20Spa!5e0!3m2!1ses!2sco!4v1700000000000",
     "horario": "Lunes a sábado, 8:00 a. m. a 6:00 p. m.",
+    "pagos": "Recibimos pagos con tarjeta.",
+    "tarjetas": [
+      "Mastercard",
+      "Maestro",
+      "Visa",
+      "American Express"
+    ],
+    "plataformaPago": "",
+    "enlacePago": "",
     "correo": "jgesteticayrelajacion@gmail.com",
     "instagram": "https://www.instagram.com/jencygomezspa/",
     "facebook": "https://www.facebook.com/Esteticarelaja/",
@@ -18,34 +27,95 @@
   },
   "piezas": [
     {
-      "imagen": "recursos/fotos/pieza-limpieza-basica.jpg",
+      "imagen": "recursos/fotos/pieza-b-f1-resultados.jpg",
+      "nombre": "una cita de valoración",
+      "alt": "Jency Gómez SPA. Resultados reales y duraderos. Se construyen con constancia y seguimiento profesional. Tratamientos personalizados. Planes por sesiones. Progreso visible. Cuidado seguro y efectivo. Da el primer paso hacia la piel y el cuerpo que deseas. Agenda tu cita: 312 669 9459.",
+      "servicio": "contacto"
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f2-limpieza.jpg",
       "nombre": "Limpieza facial básica",
-      "alt": "Limpieza facial básica. Tu piel, limpia y fresca. Incluye: higienización, exfoliación, mascarilla desincrustante, vapor ozono, extracción de comedones, alta frecuencia, mascarilla según tipo de piel, cabina fototerapia y crioterapia. Inversión: $100.000.",
-      "linea": "faciales"
+      "alt": "Tratamiento facial. Limpieza facial básica. Tu piel, limpia y fresca. Incluye: Higienización, Exfoliación, Mascarilla desincrustante, Vapor ozono, Extracción de comedones, Alta frecuencia, Mascarilla según tipo de piel, Cabina fototerapia, Crioterapia. Inversión: $100.000. Agenda tu cita: 312 669 9459."
     },
     {
-      "imagen": "recursos/fotos/pieza-limpieza-profunda-flash-glow.jpg",
-      "nombre": "Limpieza facial profunda Flash Glow",
-      "alt": "Limpieza facial profunda Flash Glow. Piel limpia, luminosa y radiante. Incluye: higienización, exfoliación, mascarilla desincrustante, vapor ozono, extracción de comedones, alta frecuencia, radiofrecuencia, microdermoabrasión, hidrodermoabrasión, peeling, mascarilla según tipo de piel, cabina fototerapia y crioterapia. Inversión: $120.000.",
-      "linea": "faciales"
+      "imagen": "recursos/fotos/pieza-b-f3-flash-glow.jpg",
+      "nombre": "Limpieza facial profunda (Flash Glow)",
+      "alt": "Limpieza facial profunda. Flash Glow. Piel limpia, luminosa y radiante. Incluye: Higienización, Exfoliación, Mascarilla desincrustante, Vapor ozono, Extracción de comedones, Hidrodermoabrasión, Radiofrecuencia, Peeling, Alta frecuencia, Mascarilla según tipo de piel, Cabina fototerapia, Crioterapia. Inversión: $120.000. Agenda tu cita: 312 669 9459."
     },
     {
-      "imagen": "recursos/fotos/pieza-limpieza-profunda-peeling.jpg",
+      "imagen": "recursos/fotos/pieza-b-f2b-dermaplaning.jpg",
+      "nombre": "Limpieza facial con dermaplaning",
+      "alt": "Limpieza facial. Limpieza facial con dermaplaning. Retira células muertas y vello fino del rostro. Piel más suave. Más luminosa. Más receptiva a tus productos. Inversión: $130.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f4-peeling.jpg",
       "nombre": "Limpieza facial profunda con peeling",
-      "alt": "Limpieza facial profunda con peeling. Incluye: higienización, exfoliación, mascarilla desincrustante, vapor ozono, extracción de comedones, microdermoabrasión, hidrodermoabrasión, peeling (aclárate, ceborregulador y antiedad), alta frecuencia, radiofrecuencia, ultrasonido, mascarilla según tipo de piel, cabina fototerapia y crioterapia. Inversión: $130.000.",
-      "linea": "faciales"
+      "alt": "Limpieza facial profunda. Limpieza con peeling. Elimina las células muertas de las capas superficiales de la piel. Incluye: Higienización, Exfoliación, Mascarilla desincrustante, Vapor ozono, Extracción de comedones, Hidrodermoabrasión, Peeling (aclárate, ceborregulador y antiedad), Alta frecuencia, Radiofrecuencia, Ultrasonido, Mascarilla según tipo de piel, Cabina fototerapia, Crioterapia. Inversión: $150.000. Agenda tu cita: 312 669 9459."
     },
     {
-      "imagen": "recursos/fotos/pieza-laser-diodo-informacion.jpg",
-      "nombre": "Depilación láser Diodo",
-      "alt": "Depilación láser Diodo. En qué consiste: el láser emite una luz que es absorbida por el pigmento del vello; la energía del haz de luz se convierte en calor, quemando la matriz del vello, lo que hace que el vello se vuelva más delgado y deje de crecer. Incluye beneficios, recomendaciones posteriores y forma de pago: 50% de descuento si cancela el paquete de 10 sesiones. Diagonal 29 # 4-16, Sta. Isabel, Dosquebradas. 3126699459.",
-      "linea": "corporales"
+      "imagen": "recursos/fotos/pieza-b-f5-hidrodermoabrasion.jpg",
+      "nombre": "Limpieza facial profunda con hidrodermoabrasión y microneedling (dermapen)",
+      "alt": "Limpieza facial profunda. Hidrodermoabrasión y dermapen. Renueva tu piel desde el interior. Incluye: Higienización, Exfoliación, Mascarilla desincrustante, Vapor ozono, Extracción de puntos negros, Microdermoabrasión, Hidrodermoabrasión, Alta frecuencia, Radiofrecuencia, Ultrasonido, Principio activo, Microneedling con dermapen, Mascarilla según tipo de piel, Cabina fototerapia, Crioterapia. Inversión: $170.000. Agenda tu cita: 312 669 9459."
     },
     {
-      "imagen": "recursos/fotos/pieza-laser-diodo-precios.jpg",
-      "nombre": "Lista de precios de depilación láser Diodo",
-      "alt": "Lista de precios de depilación láser Diodo: axilas $60.000, bikini parcial $60.000, bikini total $80.000, aureola $45.000, brazo $100.000, bigote $45.000, mentón $45.000, patilla $45.000, rostro $120.000, pecho $90.000, media pierna $100.000, pierna completa $150.000, espalda $110.000, media espalda $90.000, glúteos $100.000, abdomen $80.000. Si cancelan el total del paquete de 10 sesiones te damos un 50% de descuento.",
-      "linea": "corporales"
+      "imagen": "recursos/fotos/pieza-b-f5b-dermapen-360.jpg",
+      "nombre": "Dermapen 360° (renovación y rejuvenecimiento facial)",
+      "alt": "Renovación facial. Dermapen 360°. Renovación y rejuvenecimiento facial. Micropunción controlada. Principios activos de alta gama. Protocolo según tu piel. Inversión: $170.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f5c-prp-facial.jpg",
+      "nombre": "Plasma rico en plaquetas (facial)",
+      "alt": "Tratamiento facial. Plasma rico en plaquetas facial. Tu propia sangre estimula la regeneración celular. Estimula colágeno y elastina. Mejora textura y luminosidad. Biocompatible: bajo riesgo de alergias. Inversión: $170.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f5d-prp-capilar.jpg",
+      "nombre": "Plasma rico en plaquetas (capilar)",
+      "alt": "Tratamiento capilar. Plasma rico en plaquetas capilar. Estimula los folículos y frena la caída del cabello. Estimula los folículos pilosos. Mínimamente invasivo. Con tu propia sangre. Inversión: $100.000. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f6-exosomas.jpg",
+      "nombre": "Terapia regenerativa con exosomas",
+      "alt": "Tratamiento facial. Terapia regenerativa con exosomas. La vanguardia en rejuvenecimiento celular. Regenera y revitaliza la piel. Mejora la firmeza y elasticidad. Aporta luminosidad y frescura. Piel más joven, sana y uniforme. Inversión: $200.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f6b-pdrn.jpg",
+      "nombre": "Revitalización celular profunda (PDRN)",
+      "alt": "PDRN. Revitalización celular profunda. El secreto coreano para una piel más joven, firme y luminosa. Repara tejidos dañados. Estimula la regeneración profunda. Devuelve la vitalidad natural. Inversión: $200.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f6c-pink-glow.jpg",
+      "nombre": "Pink Glow Radiance",
+      "alt": "Tratamiento facial. Pink Glow radiance. Luminosidad y revitalización facial. Hidrata en profundidad. Atenúa manchas y unifica el tono. Efecto glow natural inmediato. Inversión: $200.000. Incluye limpieza facial profunda. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f6d-circadia.jpg",
+      "nombre": "Revitalización dérmica (Circadia)",
+      "alt": "Circadia. Revitalización dérmica. Tu piel puede verse más luminosa, uniforme y saludable. 60 minutos de cuidado personalizado. Ayuda a unificar el tono. Mejora apariencia y textura. Inversión: $200.000. Incluye productos postratamiento. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f6e-lhala-peel.jpg",
+      "nombre": "Porcelanización facial Lhala Peel",
+      "alt": "Porcelanización facial. Lhala Peel. Piel de cristal sin irritación, dolor ni tiempo de inactividad. Exfoliación no agresiva. Renovación profunda. Piel más firme y luminosa. Inversión: $170.000. Incluye limpieza facial. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f6f-lifting-coreano.jpg",
+      "nombre": "Lifting facial coreano (contouring face)",
+      "alt": "Contouring face. Lifting facial coreano. Minimiza poros y líneas de expresión. Incluye: Limpieza facial, Peeling, Estimulación muscular manual, Estimulación muscular con aparatología. Inversión: $180.000. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f6g-laminas-oro.jpg",
+      "nombre": "Rejuvenecimiento facial (terapia láminas de oro)",
+      "alt": "Rejuvenecimiento facial. Terapia láminas de oro. Lujo antiedad con oro de 24k certificado. Estimula el colágeno. Luminosidad y detox. Láminas de oro certificadas. Inversión: $200.000. Incluye limpieza facial. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f6h-tensaface.jpg",
+      "nombre": "Tensaface",
+      "alt": "No invasivo. Tensaface efecto lifting. Ampolla no inyectada para flacidez y líneas de expresión. Reafirma y mejora la elasticidad. Estimula colágeno y elastina. Piel más firme y luminosa. 1 sesión: $120.000. 3 sesiones $300.000 · 5 sesiones $430.000. Agenda tu cita: 312 669 9459."
+    },
+    {
+      "imagen": "recursos/fotos/pieza-b-f6i-cejas-impacto.jpg",
+      "nombre": "Cejas de impacto (Método Bräth)",
+      "alt": "Método Bräth. Cejas de impacto. Reactiva y fortalece el crecimiento natural del vello. Cejas, entradas y barba. Bioestimulación del folículo. Requiere valoración. Inversión: $150.000. Agenda tu cita: 312 669 9459."
     }
   ],
   "testimonios": {
@@ -113,7 +183,7 @@
           "tratamientos": [
             {
               "nombre": "Limpieza facial básica",
-              "descripcion": "",
+              "descripcion": "Renueva, refresca y consiente tu piel",
               "precio": "$100.000",
               "visible": true,
               "detalle": [
@@ -131,7 +201,8 @@
                     "Crioterapia."
                   ]
                 }
-              ]
+              ],
+              "explicacion": "Ayudamos a eliminar impurezas superficiales, retirar células muertas y mejorar la apariencia y textura de la piel."
             },
             {
               "nombre": "Limpieza facial profunda (Flash Glow)",
@@ -147,52 +218,39 @@
                     "Mascarilla desincrustante.",
                     "Vapor ozono.",
                     "Extracción de comedones.",
-                    "Microdermoabrasión.",
                     "Hidrodermoabrasión.",
+                    "Radiofrecuencia.",
                     "Peeling.",
                     "Alta frecuencia.",
-                    "Radiofrecuencia.",
                     "Mascarilla según tipo de piel.",
                     "Cabina fototerapia.",
                     "Crioterapia."
                   ]
                 }
-              ]
+              ],
+              "explicacion": "Tratamiento facial integral que combina técnicas de higiene profunda, exfoliación y renovación cutánea para ayudar a eliminar impurezas, células muertas y mejorar la apariencia de la piel. Su combinación de procedimientos y aparatología ayuda a una piel más suave, fresca, uniforme y luminosa, devolviéndole un aspecto saludable y revitalizado."
             },
             {
-              "nombre": "Limpieza facial profunda con dermaplaning",
-              "descripcion": "Piel limpia, luminosa y radiante",
+              "nombre": "Limpieza facial con dermaplaning",
+              "descripcion": "Protocolo personalizado según valoración y necesidades de tu piel",
               "precio": "$130.000",
               "visible": true,
               "detalle": [
                 {
                   "titulo": "Incluye",
                   "items": [
-                    "Higienización.",
-                    "Exfoliación.",
-                    "Mascarilla desincrustante.",
-                    "Vapor ozono.",
-                    "Extracción de comedones.",
-                    "Microdermoabrasión.",
-                    "Hidrodermoabrasión.",
-                    "Dermaplaning.",
-                    "Peeling.",
-                    "Alta frecuencia.",
-                    "Radiofrecuencia.",
-                    "Ultrasonido.",
-                    "Mascarilla según tipo de piel.",
-                    "Cabina fototerapia.",
-                    "Crioterapia."
+                    "Limpieza facial profunda."
                   ]
                 }
-              ]
+              ],
+              "explicacion": "Exfoliación física superficial que retira células muertas y vello fino del rostro mediante una cuchilla o bisturí estéril, dejando la piel más suave, luminosa y receptiva a otros productos."
             },
             {
               "nombre": "Limpieza facial profunda con peeling",
               "descripcion": "",
               "precio": "$150.000",
               "visible": true,
-              "explicacion": "Es un proceso de exfoliación que consiste en eliminar las células muertas de las capas superficiales de la piel, que en muchos casos contienen melanina y provoca que se vean manchas.",
+              "explicacion": "Es un proceso de exfoliación que consiste en eliminar las células muertas de las capas superficiales de la piel, que en muchos casos contienen melanina y provocan que se vean manchas.",
               "detalle": [
                 {
                   "titulo": "Incluye",
@@ -202,7 +260,6 @@
                     "Mascarilla desincrustante.",
                     "Vapor ozono.",
                     "Extracción de comedones.",
-                    "Microdermoabrasión.",
                     "Hidrodermoabrasión.",
                     "Peeling (aclárate, ceborregulador y antiedad).",
                     "Alta frecuencia.",
@@ -249,12 +306,20 @@
           "nombre": "Plasma rico en plaquetas",
           "tratamientos": [
             {
-              "nombre": "Plasma rico en plaquetas facial",
+              "nombre": "Plasma rico en plaquetas (facial)",
               "descripcion": "",
               "precio": "$170.000",
               "visible": true,
-              "explicacion": "El plasma rico en plaquetas (PRP) es un tratamiento regenerativo autólogo, obtenido de la sangre del propio paciente, que concentra factores de crecimiento para estimular la reparación de tejidos, colágeno y elastina.",
+              "explicacion": "Es un tratamiento autólogo: se utiliza una muestra de tu propia sangre para estimular la regeneración celular.",
               "detalle": [
+                {
+                  "titulo": "Beneficios principales",
+                  "items": [
+                    "Estimula el colágeno y la elastina: mejora la firmeza, reduce la flacidez y suaviza líneas de expresión.",
+                    "Mejora la textura y luminosidad: aporta vitalidad a pieles apagadas y mejora la apariencia de cicatrices de acné o poros.",
+                    "Es biocompatible: al provenir de la sangre del propio paciente, reduce drásticamente el riesgo de alergias o rechazos."
+                  ]
+                },
                 {
                   "titulo": "Incluye",
                   "items": [
@@ -264,17 +329,32 @@
               ]
             },
             {
-              "nombre": "Plasma rico en plaquetas capilar",
+              "nombre": "Plasma rico en plaquetas (capilar)",
               "descripcion": "",
               "precio": "$100.000",
               "visible": true,
-              "explicacion": "Técnica que permite trabajar los factores de crecimiento existentes en la sangre del paciente, acelerando el crecimiento y frenando la caída del pelo."
+              "explicacion": "Es un tratamiento regenerativo y mínimamente invasivo que utiliza la propia sangre del paciente para estimular los folículos pilosos y frenar la caída del cabello."
             }
           ]
         },
         {
           "nombre": "Rejuvenecimiento y renovación",
           "tratamientos": [
+            {
+              "nombre": "Dermapen 360° (renovación y rejuvenecimiento facial)",
+              "descripcion": "Protocolo personalizado según valoración y necesidades de tu piel",
+              "precio": "$170.000",
+              "visible": true,
+              "explicacion": "Tratamiento facial de vanguardia que actúa de forma inteligente sobre múltiples necesidades cutáneas, mediante micropunción controlada y la infusión de principios activos de alta gama (como cócteles despigmentantes, péptidos y tensores).",
+              "detalle": [
+                {
+                  "titulo": "Incluye",
+                  "items": [
+                    "Limpieza facial profunda."
+                  ]
+                }
+              ]
+            },
             {
               "nombre": "Porcelanización facial Lhala Peel",
               "descripcion": "",
@@ -299,7 +379,7 @@
               ]
             },
             {
-              "nombre": "Lifting facial (contouring face)",
+              "nombre": "Lifting facial coreano (contouring face)",
               "descripcion": "Minimiza poros y líneas de expresión",
               "precio": "$180.000",
               "visible": true,
@@ -311,7 +391,7 @@
                     "Limpieza facial.",
                     "Peeling.",
                     "Estimulación muscular manual.",
-                    "Estimulación muscular aparatología."
+                    "Estimulación muscular con aparatología."
                   ]
                 }
               ]
@@ -321,7 +401,7 @@
               "descripcion": "Láminas de oro certificadas",
               "precio": "$200.000",
               "visible": true,
-              "explicacion": "Es un tratamiento de lujo antiedad y reafirmante que utiliza laminillas de oro de 24k (99,9% pureza), crema especializada y mascarillas Hydrojelly para iluminar, combatir el envejecimiento, reducir toxinas y mejorar la firmeza de la piel. Es ideal tras procedimientos como limpieza profunda o láser.",
+              "explicacion": "Es un tratamiento de lujo antiedad y reafirmante que utiliza laminillas de oro de 24k (99,9 % de pureza), crema especializada y mascarillas Hydrojelly para iluminar, combatir el envejecimiento, reducir toxinas y mejorar la firmeza de la piel. Es ideal tras procedimientos como limpieza profunda o láser.",
               "detalle": [
                 {
                   "titulo": "Beneficios de la terapia de oro (Gold Therapy) Esthemax",
@@ -342,8 +422,8 @@
               ]
             },
             {
-              "nombre": "Rejuvenecimiento facial con exosomas",
-              "descripcion": "",
+              "nombre": "Terapia regenerativa con exosomas",
+              "descripcion": "La vanguardia en rejuvenecimiento celular",
               "precio": "$200.000",
               "visible": true,
               "detalle": [
@@ -367,13 +447,11 @@
                 {
                   "titulo": "Incluye",
                   "items": [
-                    "Limpieza facial profunda.",
-                    "Microneedling con dermapen.",
-                    "Principio activo (exosomas).",
-                    "Cabina fototerapia."
+                    "Limpieza facial profunda."
                   ]
                 }
-              ]
+              ],
+              "explicacion": "Lleva tu piel al siguiente nivel con nuestro tratamiento más innovador en biotecnología estética. Los exosomas son las «mensajeras» celulares del futuro: pequeñas vesículas que transportan señales de regeneración directamente a tus células para activar una reparación profunda desde el interior."
             },
             {
               "nombre": "Hidratación y tonificación con dermapen",
@@ -411,33 +489,54 @@
               ]
             },
             {
-              "nombre": "Rejuvenecimiento facial con Lapuroon",
+              "nombre": "Revitalización celular profunda (PDRN)",
               "descripcion": "",
               "precio": "$200.000",
               "visible": true,
-              "explicacion": "Es un complejo biológico compuesto por fragmentos de ADN de origen natural, específicamente extraídos del esperma o tejidos de peces como el salmón. Su relevancia médica y cosmética radica en sus capacidades regenerativas y de reparación celular.",
+              "explicacion": "Descubre el secreto coreano más avanzado para una piel visiblemente más joven, firme y luminosa. Nuestro tratamiento con PDRN (esperma de salmón) actúa directamente a nivel celular para reparar los tejidos dañados, estimular la regeneración profunda y devolverle a tu rostro su vitalidad natural.",
               "detalle": [
                 {
                   "titulo": "Incluye",
                   "items": [
-                    "Limpieza facial profunda.",
-                    "Microneedling con dermapen."
+                    "Limpieza facial profunda."
                   ]
                 }
               ]
             },
             {
-              "nombre": "Rejuvenecimiento facial con Pinkglow",
-              "descripcion": "",
+              "nombre": "Pink Glow Radiance",
+              "descripcion": "Luminosidad y revitalización facial",
               "precio": "$200.000",
               "visible": true,
-              "explicacion": "Es un cóctel biorrevitalizante con 55 principios activos, incluyendo: glutatión, ácido hialurónico, 23 aminoácidos, 13 vitaminas y 14 minerales, formulado para nutrir y renovar la piel. Su acción mejora la luminosidad, la elasticidad y la uniformidad del rostro, logrando un aspecto más joven y saludable.",
+              "explicacion": "Tratamiento facial revitalizante diseñado para devolverle la vida a las pieles apagadas. Mediante un cóctel ultraconcentrado de vitaminas, péptidos y ácido hialurónico, este protocolo hidrata en profundidad, atenúa pequeñas manchas, unifica el tono y aporta una luminosidad inmediata (efecto glow natural).",
               "detalle": [
                 {
                   "titulo": "Incluye",
                   "items": [
-                    "Limpieza facial profunda.",
-                    "Microneedling con dermapen."
+                    "Limpieza facial profunda."
+                  ]
+                }
+              ]
+            },
+            {
+              "nombre": "Revitalización dérmica (Circadia)",
+              "descripcion": "Tu piel puede verse más luminosa, uniforme y saludable",
+              "precio": "$200.000",
+              "visible": true,
+              "explicacion": "Una experiencia profesional diseñada según las necesidades de tu piel: 60 minutos de cuidado facial personalizado dedicados a transformar tu rutina.",
+              "detalle": [
+                {
+                  "titulo": "Beneficios",
+                  "items": [
+                    "Luminosidad y aspecto revitalizado.",
+                    "Ayuda a unificar el tono.",
+                    "Mejora la apariencia y textura de la piel."
+                  ]
+                },
+                {
+                  "titulo": "Incluye",
+                  "items": [
+                    "Productos postratamiento."
                   ]
                 }
               ]
@@ -462,7 +561,8 @@
                   "titulo": "Precios",
                   "items": [
                     "1 sesión: $120.000.",
-                    "3 sesiones: $300.000."
+                    "3 sesiones: $300.000.",
+                    "5 sesiones: $430.000."
                   ]
                 },
                 {
@@ -515,6 +615,13 @@
           "nombre": "Mirada y labios",
           "tratamientos": [
             {
+              "nombre": "Cejas de impacto (Método Bräth)",
+              "descripcion": "Requiere valoración",
+              "precio": "$150.000",
+              "visible": true,
+              "explicacion": "El Método Bräth® es un tratamiento de bioestimulación que trabaja directamente sobre el folículo para reactivar, fortalecer y aumentar el crecimiento natural del vello en cejas, entradas, barba y zonas afectadas por alopecia areata. Combina estimulación mecánica controlada (Dermapen, Hydrapen o máquina rotativa) con principios activos profesionales, generando oxigenación, nutrición profunda y regeneración progresiva del folículo."
+            },
+            {
               "nombre": "Micropigmentación de cejas y labios",
               "descripcion": "",
               "precio": "",
@@ -528,14 +635,16 @@
             }
           ]
         }
-      ]
+      ],
+      "imagen": "recursos/fotos/linea-faciales.jpg",
+      "imagenAlt": "Ojo y piel del rostro iluminados"
     },
     {
       "id": "corporales",
       "nombre": "Corporales",
       "nombreLargo": "Tratamientos corporales",
       "visible": true,
-      "resumen": "Reductores, glúteos, celulitis, post operatorio, masaje relajante, sueroterapia y depilación láser.",
+      "resumen": "Reductores, glúteos, celulitis, postoperatorio, masaje relajante, sueroterapia y depilación láser.",
       "titulo": "Te ayudamos a reducir, tonificar y",
       "tituloFirma": "moldear tu cuerpo",
       "entrada": "Ven y juntas escogemos el tratamiento más indicado para ti.",
@@ -596,7 +705,7 @@
             {
               "nombre": "Tratamiento anticelulitis (10 sesiones)",
               "descripcion": "",
-              "precio": "$800.000",
+              "precio": "$750.000",
               "visible": true,
               "detalle": [
                 {
@@ -605,8 +714,7 @@
                     "Vacumterapia.",
                     "Masaje anticelulítico.",
                     "Corrientes rusas.",
-                    "Lipo-láser.",
-                    "Carboxiterapia.",
+                    "Lipoláser.",
                     "Tensamax."
                   ]
                 }
@@ -617,8 +725,17 @@
               "descripcion": "",
               "precio": "$700.000",
               "visible": true,
-              "explicacion": "Tratamiento de radiofrecuencia monopolar.",
+              "explicacion": "Tratamiento no invasivo basado en radiofrecuencia monopolar (capacitiva y resistiva) que genera un calentamiento controlado en las capas profundas de la piel y el tejido adiposo.",
               "detalle": [
+                {
+                  "titulo": "Beneficios",
+                  "items": [
+                    "Reduce medidas.",
+                    "Tonifica la piel.",
+                    "Define tus curvas.",
+                    "Mejora la fibrosis."
+                  ]
+                },
                 {
                   "titulo": "Se utiliza para tratar",
                   "items": [
@@ -636,19 +753,19 @@
           ]
         },
         {
-          "nombre": "Post operatorio",
+          "nombre": "Postoperatorio",
           "tratamientos": [
             {
-              "nombre": "Drenajes post operatorios (10 sesiones)",
+              "nombre": "Drenajes postoperatorios (10 sesiones)",
               "descripcion": "",
-              "precio": "$800.000",
+              "precio": "$1.000.000",
               "visible": true,
               "detalle": [
                 {
                   "titulo": "Incluye",
                   "items": [
-                    "Drenaje linfático manual.",
-                    "Aparatología (indicada para el post operatorio)."
+                    "Drenaje linfático corporal.",
+                    "Aparatología (indicada para el postoperatorio)."
                   ]
                 }
               ]
@@ -672,7 +789,6 @@
                     "Mascarilla desincrustante.",
                     "Vapor ozono.",
                     "Extracción.",
-                    "Microdermoabrasión.",
                     "Alta frecuencia.",
                     "Mascarilla.",
                     "Cabina fototerapia.",
@@ -685,7 +801,7 @@
               "nombre": "Cauterización de lunares y acrocordones",
               "descripcion": "",
               "precio": "Requiere valoración",
-              "visible": false,
+              "visible": true,
               "explicacion": "Los acrocordones son crecimientos benignos de la piel que normalmente confundimos con verrugas. Aparecen en zonas típicas, como el cuello, las axilas y las ingles. No son contagiosos y pueden ser eliminados de una forma rápida y segura."
             }
           ]
@@ -903,16 +1019,18 @@
             }
           ]
         }
-      ]
+      ],
+      "imagen": "recursos/fotos/linea-corporales.jpg",
+      "imagenAlt": "Mujer relajada durante un tratamiento corporal con Tensamax"
     },
     {
       "id": "depilacion-laser",
       "nombre": "Depilación láser",
-      "nombreLargo": "Depilación con láser",
+      "nombreLargo": "Depilación láser Diodo",
       "visible": false,
-      "resumen": "Pregunta por este servicio en tu cita de valoración.",
+      "resumen": "Láser Diodo para axilas, rostro, piernas y más zonas.",
       "titulo": "Depilación",
-      "tituloFirma": "con láser",
+      "tituloFirma": "láser Diodo",
       "entrada": "Escríbenos para contarte cómo funciona este servicio y separar tu cita de valoración.",
       "grupos": [
         {
@@ -1053,7 +1171,183 @@
           "lista": []
         }
       ],
-      "prefijoMensaje": "depilación láser Diodo en "
+      "prefijoMensaje": "depilación láser Diodo en ",
+      "imagen": "recursos/fotos/linea-depilacion-laser.jpg",
+      "imagenAlt": "Sesión de depilación con láser Diodo en la zona bikini"
     }
-  ]
+  ],
+  "privacidad": {
+    "responsableNombre": "",
+    "responsableDocumento": "",
+    "correoSolicitudes": "jgesteticayrelajacion@gmail.com",
+    "vigenciaDesde": "",
+    "plataformaAlojamiento": "GitHub Pages"
+  },
+  "piezasCorporales": {
+    "activa": true,
+    "etiqueta": "Tratamientos",
+    "titulo": "Elige tu",
+    "firma": "tratamiento",
+    "lista": [
+      {
+        "imagen": "recursos/fotos/pieza-b-c1-reduccion.jpg",
+        "nombre": "Tratamiento de reducción",
+        "texto": "Manejamos varios tratamientos de reducción en donde combinamos mesoterapia, aparatología y técnicas de punta. Agenda tu cita de valoración para encontrar el más indicado.",
+        "precio": "$650.000",
+        "alt": "Tratamiento corporal. Tratamiento de reducción. La última tecnología para la eliminación de grasa localizada. Incluye: Lipoláser, Tensamax, vacumterapia, radiofrecuencia, ultracavitación, corrientes rusas, termoterapia, masaje reductor, plan nutricional, plan de batidos, kit desechable. 10 sesiones: $650.000. Agenda tu cita: 312 669 9459."
+      },
+      {
+        "imagen": "recursos/fotos/pieza-b-c2-gluteos-plasma.jpg",
+        "nombre": "Reafirma y tonifica tus glúteos con plasma y vitamina C (10 sesiones)",
+        "texto": "Incluye: Vitamina C, plasma rico en plaquetas, vacumterapia, Tensamax, mascarilla de colágeno…",
+        "precio": "$750.000",
+        "alt": "Tratamiento corporal. Reafirma tus glúteos con plasma. Plasma rico en plaquetas y vitamina C para tonificar. Incluye: Vitamina C, plasma rico en plaquetas, vacumterapia, Tensamax, mascarilla de colágeno, masaje de levantamiento, corrientes rusas, crioterapia, metalterapia. 10 sesiones: $750.000. Agenda tu cita: 312 669 9459."
+      },
+      {
+        "imagen": "recursos/fotos/pieza-b-c3-gluteos-impacto.jpg",
+        "nombre": "Glúteos de impacto (10 sesiones)",
+        "texto": "Incluye: Peptonas, vacumterapia, masajes, metalterapia, ozonoterapia…",
+        "precio": "$850.000",
+        "alt": "Tratamiento corporal. Glúteos de impacto. Volumen y firmeza, sesión a sesión. Incluye: Peptonas, vacumterapia, masajes, metalterapia, ozonoterapia, crioterapia, corrientes rusas, tensamax. 10 sesiones: $850.000. Agenda tu cita: 312 669 9459."
+      },
+      {
+        "imagen": "recursos/fotos/pieza-b-c4-anticelulitis.jpg",
+        "nombre": "Tratamiento anticelulitis (10 sesiones)",
+        "texto": "Incluye: Vacumterapia, masaje anticelulítico, corrientes rusas, lipoláser y Tensamax.",
+        "precio": "$750.000",
+        "alt": "Tratamiento corporal. Tratamiento anticelulitis. Una piel más lisa y uniforme. Incluye: Vacumterapia, Masaje anticelulítico, Corrientes rusas, Lipoláser, Tensamax. 10 sesiones: $750.000. Agenda tu cita: 312 669 9459."
+      },
+      {
+        "imagen": "recursos/fotos/pieza-b-c5-tensamax.jpg",
+        "nombre": "Tensamax (10 sesiones)",
+        "texto": "Tratamiento de radiofrecuencia monopolar.",
+        "precio": "$700.000",
+        "alt": "Tratamiento corporal. Tensamax corporal. Regálale a tu cuerpo la firmeza que merece. Tonifica y reafirma tu cuerpo. Mejora la firmeza y elasticidad de tu piel. Apoya el tratamiento de grasa localizada. 10 sesiones: $700.000. Agenda tu cita: 312 669 9459."
+      },
+      {
+        "imagen": "recursos/fotos/pieza-b-c6-drenajes.jpg",
+        "nombre": "Drenajes postoperatorios (10 sesiones)",
+        "texto": "Incluye: Drenaje linfático corporal y aparatología (indicada para el postoperatorio).",
+        "precio": "$1.000.000",
+        "alt": "Postoperatorio. Drenajes postoperatorios. Acompañamos tu recuperación con manos expertas. Incluye: Drenaje linfático corporal, Aparatología indicada para el postoperatorio. 10 sesiones: $1.000.000. Agenda tu cita: 312 669 9459."
+      },
+      {
+        "imagen": "recursos/fotos/pieza-b-c7-espalda.jpg",
+        "nombre": "Limpieza profunda de espalda",
+        "texto": "Incluye: Higienización, exfoliación, mascarilla desincrustante, vapor ozono, extracción…",
+        "precio": "$120.000",
+        "alt": "Cuidado de la piel. Limpieza profunda de espalda. Tu espalda, limpia y renovada. Incluye: Higienización, Exfoliación, Mascarilla desincrustante, Vapor ozono, Extracción, Alta frecuencia, Mascarilla, Cabina fototerapia, Crioterapia. Inversión: $120.000. Agenda tu cita: 312 669 9459."
+      },
+      {
+        "imagen": "recursos/fotos/pieza-b-c7a-masaje-espalda-cuello.jpg",
+        "nombre": "Masaje relajante (espalda y cuello)",
+        "texto": "",
+        "precio": "$80.000",
+        "alt": "Relajación. Masaje relajante espalda y cuello. Suelta la tensión del día. Incluye: Masaje manual, Electroestimulación, Aromaterapia, Piedras volcánicas, Bambuterapia. Inversión: $80.000. Agenda tu cita: 312 669 9459."
+      },
+      {
+        "imagen": "recursos/fotos/pieza-b-c7b-masaje-cuerpo-completo.jpg",
+        "nombre": "Masaje relajante (cuerpo completo)",
+        "texto": "",
+        "precio": "$100.000",
+        "alt": "Relajación. Masaje relajante cuerpo completo. Un tiempo solo para ti, de pies a cabeza. Incluye: Masaje manual, Bambuterapia, Piedras volcánicas, Aromaterapia, Electroestimulación. Inversión: $100.000. Agenda tu cita: 312 669 9459."
+      },
+      {
+        "imagen": "recursos/fotos/pieza-b-c7c-chocolaterapia.jpg",
+        "nombre": "Masaje relajante (chocolaterapia)",
+        "texto": "",
+        "precio": "$120.000",
+        "alt": "Relajación. Masaje relajante chocolaterapia. Un ritual dulce que nutre y relaja. Incluye: Masaje manual, Bambuterapia, Piedras volcánicas, Aromaterapia, Exfoliación, Envoltura corporal en chocolate, Ducha de agua caliente. Inversión: $120.000. Agenda tu cita: 312 669 9459."
+      },
+      {
+        "imagen": "recursos/fotos/pieza-b-c8-bikini-axilas.jpg",
+        "nombre": "Depilación láser Diodo bikini + axilas (10 sesiones por zona)",
+        "texto": "",
+        "precio": "$500.000",
+        "alt": "Depilación láser Diodo. Bikini + axilas. Regálate una belleza que dura esta Navidad. Piel suave y sin vello. Resultados visibles. Piel más suave y libre. 10 sesiones por zona: $500.000. Agenda tu cita: 312 669 9459.",
+        "servicio": "corporales"
+      },
+      {
+        "imagen": "recursos/fotos/pieza-b-c9-bikini.jpg",
+        "nombre": "Depilación láser Diodo bikini (10 sesiones)",
+        "texto": "",
+        "precio": "$280.000",
+        "alt": "Depilación láser Diodo. Zona bikini. Piel suave, libre de vello y sin irritaciones. Sesiones rápidas y cómodas. Piel suave y sin irritación. Valoración y seguimiento profesional. 10 sesiones: $280.000. Agenda tu cita: 312 669 9459.",
+        "servicio": "corporales|Bikini total"
+      }
+    ]
+  },
+  "tienda": {
+    "activa": true,
+    "nombre": "Tienda",
+    "titulo": "Cuidado",
+    "tituloFirma": "para llevar a casa",
+    "entrada": "Productos para continuar en casa el cuidado de tu piel. Pídelos por WhatsApp y te confirmamos disponibilidad, pago y entrega.",
+    "categorias": [
+      "Rostro",
+      "Cuerpo",
+      "Cuidado en casa"
+    ],
+    "productos": [],
+    "envios": "Entregas en Dosquebradas y Pereira o recogida en el spa. Costo y tiempo de envío se confirman por WhatsApp antes del pago.",
+    "pagos": "Pago con tarjeta, transferencia o en efectivo al recoger. El pedido se despacha una vez confirmado el pago.",
+    "cambios": "Si el producto llega en mal estado o no corresponde a lo pedido, escríbenos dentro de los cinco (5) días hábiles siguientes a la entrega y lo cambiamos o te devolvemos el dinero. Por higiene, no se aceptan cambios de productos abiertos o usados, salvo por defecto de calidad.",
+    "precios": "Los precios están en pesos colombianos e incluyen los impuestos aplicables.",
+    "vigenciaDesde": ""
+  },
+  "contador": {
+    "activo": true,
+    "espacio": "jencygomezspa",
+    "clave": "visitas"
+  },
+  "bono": {
+    "activo": true,
+    "etiqueta": "Bono regalo",
+    "titulo": "Regala",
+    "tituloFirma": "bienestar",
+    "texto": "Un detalle para alguien especial: elige un valor o un tratamiento y nosotras preparamos el bono digital con su nombre y tu mensaje.",
+    "montos": [
+      "$100.000",
+      "$150.000",
+      "$200.000",
+      "$300.000"
+    ],
+    "condiciones": [
+      "Pagas con tarjeta o transferencia y te enviamos el bono digital por WhatsApp.",
+      "La persona agenda su cita al 312 669 9459 presentando el bono.",
+      "Vigencia y condiciones se confirman al momento de la compra."
+    ],
+    "disenos": [
+      {
+        "id": "clasico",
+        "nombre": "Clásico",
+        "activo": true
+      },
+      {
+        "id": "rubor",
+        "nombre": "Rubor",
+        "activo": true
+      },
+      {
+        "id": "dorado",
+        "nombre": "Dorado",
+        "activo": true
+      },
+      {
+        "id": "botanico",
+        "nombre": "Botánico",
+        "activo": true
+      },
+      {
+        "id": "medallon",
+        "nombre": "Medallón",
+        "activo": true
+      },
+      {
+        "id": "celebracion",
+        "nombre": "Celebración",
+        "activo": true
+      }
+    ]
+  }
 }

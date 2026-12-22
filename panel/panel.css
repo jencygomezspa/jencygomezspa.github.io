@@ -44,3 +44,4 @@
 .panel-error{color:var(--peligro);font-weight:700}
 .panel-demo{background:var(--rubor);text-align:center;padding:.5rem 1rem;font-size:.9rem}
 .panel-logo{width:190px;margin:1rem auto 0;display:block;mix-blend-mode:multiply}
+#volver{position:fixed;left:1rem;bottom:1rem;z-index:50;background:#fff;color:#463830;border:1px solid #86661a;border-radius:999px;padding:.55rem 1rem;font:700 .85rem Mulish,sans-serif;text-decoration:none}#panel:not([hidden])~#volver{bottom:auto;top:.75rem;right:.75rem;left:auto;padding:.4rem .8rem;font-size:.75rem}
