@@ -38,8 +38,12 @@
   var HOJITA = '<svg class="hojita" viewBox="-20 -100 90 105" aria-hidden="true" stroke="currentColor" stroke-width="2.4">' + RAMA + "</svg>";
 
   /* Carrusel de piezas gráficas: se muestran completas, sin recortar, y se amplían al tocarlas */
-  function piezas(c) {
-    var lista = (c.piezas || []).filter(function (p) { return p.imagen; }), i = c.inicio;
+  function listaPiezas(c, linea) {
+    return (c.piezas || []).filter(function (p) { return p.imagen && (p.linea || "faciales") === linea; });
+  }
+  function piezas(c, linea) {
+    linea = linea || "faciales";
+    var lista = listaPiezas(c, linea), i = linea === "faciales" ? c.inicio : { piezasEtiqueta: "Tratamientos", piezasTitulo: "Elige tu", piezasFirma: "cuidado corporal" };
     if (!lista.length) return "";
     var figuras = lista.map(function (p, k) {
       return '<button type="button" class="pieza" data-i="' + k + '" aria-label="Ampliar: ' + esc(p.nombre) + '"><img src="' + esc(foto(p.imagen)) + '" alt="' + esc(p.alt) + '"' + (k ? ' loading="lazy"' : "") + "></button>";
@@ -49,7 +53,7 @@
     }).join("");
     var mandos = lista.length > 1 ? '<div class="mandos"><button type="button" class="flecha" data-d="-1" aria-label="Pieza anterior">‹</button>' + puntos +
       '<button type="button" class="flecha" data-d="1" aria-label="Pieza siguiente">›</button><button type="button" class="pausa"></button></div>' : "";
-    return '<section class="piezas" aria-roledescription="carrusel" aria-label="Piezas de tratamientos"><div class="envoltura"><span class="versalitas">' + esc(i.piezasEtiqueta) + "</span><h2>" + esc(i.piezasTitulo) +
+    return '<section class="piezas" data-linea="' + esc(linea) + '" aria-roledescription="carrusel" aria-label="Piezas de tratamientos"><div class="envoltura"><span class="versalitas">' + esc(i.piezasEtiqueta) + "</span><h2>" + esc(i.piezasTitulo) +
       '<span class="firma">' + esc(i.piezasFirma) + '</span></h2></div><div class="escenario">' + figuras + "</div>" + mandos +
       '<div class="pieza-accion"><a class="boton" target="_blank" rel="noopener" href="#">Agendar este tratamiento</a></div>' +
       '<dialog class="visor" aria-label="Pieza ampliada"><button type="button" class="visor-cerrar">Cerrar</button><img alt=""></dialog></section>';
@@ -58,7 +62,7 @@
   function activarPiezas(raizEl, c) {
     clearInterval(relojPiezas);
     var s = raizEl.querySelector(".piezas"); if (!s) return;
-    var lista = c.piezas.filter(function (p) { return p.imagen; });
+    var lista = listaPiezas(c, s.getAttribute("data-linea") || "faciales");
     var fs = s.querySelectorAll(".pieza"), ps = s.querySelectorAll(".punto"), bp = s.querySelector(".pausa"), n = fs.length, a = 0;
     var cta = s.querySelector(".pieza-accion a"), visor = s.querySelector(".visor"), vimg = visor.querySelector("img");
     var quieto = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches, parado = quieto, sobre = false;
@@ -200,7 +204,7 @@
     }).join("") + "</div>" : "";
     return '<section class="titular">' + PINCELADA + '<div class="envoltura"><span class="versalitas">' + esc(l.nombreLargo) + "</span><h1>" + esc(l.titulo) +
       '<span class="firma">' + esc(l.tituloFirma) + '</span></h1><p class="entrada">' + esc(l.entrada) + "</p>" + boton + "</div></section>" +
-      '<div class="envoltura">' + bloques + cartas + "</div>" + cierre(c, "Cada cuerpo es distinto:", "empecemos por una valoración");
+      (l.id === "corporales" ? piezas(c, "corporales") : "") + '<div class="envoltura">' + bloques + cartas + "</div>" + cierre(c, "Cada cuerpo es distinto:", "empecemos por una valoración");
   }
 
   function contacto(c) {

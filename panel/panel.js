@@ -144,12 +144,13 @@
       return '<div class="panel-tarjeta"><div class="panel-foto">' + mini + '<label><span class="panel-ayuda">Elige la pieza gráfica.</span><br><input type="file" accept="image/*" data-f="' + r + '.imagen"></label></div>' +
         campo("Nombre del tratamiento", r + ".nombre", "text", "Es el que llega en el mensaje de WhatsApp.") +
         campo("Texto de la pieza", r + ".alt", "largo", "Copia lo que dice la imagen. Ayuda a personas con discapacidad visual y a Google.") +
+        '<label class="campo">Carrusel<select data-r="' + r + '.linea"><option value="faciales"' + ((d.linea || "faciales") === "faciales" ? " selected" : "") + '>Faciales (inicio)</option><option value="corporales"' + (d.linea === "corporales" ? " selected" : "") + '>Corporales</option></select></label>' +
         '<div class="panel-fila"><button type="button" class="mini" data-m="' + i + ',-1" aria-label="Mover antes">↑</button><button type="button" class="mini" data-m="' + i + ',1" aria-label="Mover después">↓</button>' +
         '<button type="button" class="mini peligro" data-q="' + i + '">Quitar</button></div></div>';
     }).join("");
     marco("Carrusel de tratamientos", '<p class="panel-ayuda">Las piezas se muestran completas, sin recortar. Una pieza sin imagen no sale en la página.</p>' + filas + '<button type="button" id="mas">+ Agregar pieza</button>', true);
     enlazarCampos();
-    el.querySelector("#mas").onclick = function () { datos.piezas.push({ imagen: "", nombre: "Nuevo tratamiento", alt: "" }); cambio(); dibujar(); };
+    el.querySelector("#mas").onclick = function () { datos.piezas.push({ imagen: "", nombre: "Nuevo tratamiento", alt: "", linea: "faciales" }); cambio(); dibujar(); };
     el.querySelectorAll("[data-m]").forEach(function (b) { b.onclick = function () {
       var p = b.dataset.m.split(",").map(Number), j = p[0] + p[1], l = datos.piezas;
       if (j < 0 || j >= l.length) return;

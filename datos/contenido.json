@@ -20,27 +20,32 @@
     {
       "imagen": "recursos/fotos/pieza-limpieza-basica.jpg",
       "nombre": "Limpieza facial básica",
-      "alt": "Limpieza facial básica. Tu piel, limpia y fresca. Incluye: higienización, exfoliación, mascarilla desincrustante, vapor ozono, extracción de comedones, alta frecuencia, mascarilla según tipo de piel, cabina fototerapia y crioterapia. Inversión: $100.000."
+      "alt": "Limpieza facial básica. Tu piel, limpia y fresca. Incluye: higienización, exfoliación, mascarilla desincrustante, vapor ozono, extracción de comedones, alta frecuencia, mascarilla según tipo de piel, cabina fototerapia y crioterapia. Inversión: $100.000.",
+      "linea": "faciales"
     },
     {
       "imagen": "recursos/fotos/pieza-limpieza-profunda-flash-glow.jpg",
       "nombre": "Limpieza facial profunda Flash Glow",
-      "alt": "Limpieza facial profunda Flash Glow. Piel limpia, luminosa y radiante. Incluye: higienización, exfoliación, mascarilla desincrustante, vapor ozono, extracción de comedones, alta frecuencia, radiofrecuencia, microdermoabrasión, hidrodermoabrasión, peeling, mascarilla según tipo de piel, cabina fototerapia y crioterapia. Inversión: $120.000."
+      "alt": "Limpieza facial profunda Flash Glow. Piel limpia, luminosa y radiante. Incluye: higienización, exfoliación, mascarilla desincrustante, vapor ozono, extracción de comedones, alta frecuencia, radiofrecuencia, microdermoabrasión, hidrodermoabrasión, peeling, mascarilla según tipo de piel, cabina fototerapia y crioterapia. Inversión: $120.000.",
+      "linea": "faciales"
     },
     {
       "imagen": "recursos/fotos/pieza-limpieza-profunda-peeling.jpg",
       "nombre": "Limpieza facial profunda con peeling",
-      "alt": "Limpieza facial profunda con peeling. Incluye: higienización, exfoliación, mascarilla desincrustante, vapor ozono, extracción de comedones, microdermoabrasión, hidrodermoabrasión, peeling (aclárate, ceborregulador y antiedad), alta frecuencia, radiofrecuencia, ultrasonido, mascarilla según tipo de piel, cabina fototerapia y crioterapia. Inversión: $130.000."
+      "alt": "Limpieza facial profunda con peeling. Incluye: higienización, exfoliación, mascarilla desincrustante, vapor ozono, extracción de comedones, microdermoabrasión, hidrodermoabrasión, peeling (aclárate, ceborregulador y antiedad), alta frecuencia, radiofrecuencia, ultrasonido, mascarilla según tipo de piel, cabina fototerapia y crioterapia. Inversión: $130.000.",
+      "linea": "faciales"
     },
     {
       "imagen": "recursos/fotos/pieza-laser-diodo-informacion.jpg",
       "nombre": "Depilación láser Diodo",
-      "alt": "Depilación láser Diodo. En qué consiste: el láser emite una luz que es absorbida por el pigmento del vello; la energía del haz de luz se convierte en calor, quemando la matriz del vello, lo que hace que el vello se vuelva más delgado y deje de crecer. Incluye beneficios, recomendaciones posteriores y forma de pago: 50% de descuento si cancela el paquete de 10 sesiones. Diagonal 29 # 4-16, Sta. Isabel, Dosquebradas. 3126699459."
+      "alt": "Depilación láser Diodo. En qué consiste: el láser emite una luz que es absorbida por el pigmento del vello; la energía del haz de luz se convierte en calor, quemando la matriz del vello, lo que hace que el vello se vuelva más delgado y deje de crecer. Incluye beneficios, recomendaciones posteriores y forma de pago: 50% de descuento si cancela el paquete de 10 sesiones. Diagonal 29 # 4-16, Sta. Isabel, Dosquebradas. 3126699459.",
+      "linea": "corporales"
     },
     {
       "imagen": "recursos/fotos/pieza-laser-diodo-precios.jpg",
       "nombre": "Lista de precios de depilación láser Diodo",
-      "alt": "Lista de precios de depilación láser Diodo: axilas $60.000, bikini parcial $60.000, bikini total $80.000, aureola $45.000, brazo $100.000, bigote $45.000, mentón $45.000, patilla $45.000, rostro $120.000, pecho $90.000, media pierna $100.000, pierna completa $150.000, espalda $110.000, media espalda $90.000, glúteos $100.000, abdomen $80.000. Si cancelan el total del paquete de 10 sesiones te damos un 50% de descuento."
+      "alt": "Lista de precios de depilación láser Diodo: axilas $60.000, bikini parcial $60.000, bikini total $80.000, aureola $45.000, brazo $100.000, bigote $45.000, mentón $45.000, patilla $45.000, rostro $120.000, pecho $90.000, media pierna $100.000, pierna completa $150.000, espalda $110.000, media espalda $90.000, glúteos $100.000, abdomen $80.000. Si cancelan el total del paquete de 10 sesiones te damos un 50% de descuento.",
+      "linea": "corporales"
     }
   ],
   "testimonios": {
