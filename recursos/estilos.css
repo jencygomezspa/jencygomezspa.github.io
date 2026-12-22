@@ -410,3 +410,8 @@ form.cita .diseno{display:block}
 .bono-pista{font-size:.86rem;color:var(--tinta-suave)}
 @media (min-width:861px){.bono-pista{display:none}}
 @media (prefers-reduced-motion:reduce){.bc-pista{transition:none}}
+
+/* Mapa visible y botón legible */
+.mapa-tarjeta .mapa-vivo{margin:0 0 .9rem;height:260px}
+.mapa-acciones .boton:not(.linea){color:#fff}
+.mapa-acciones .boton:not(.linea):hover{color:#fff;background:var(--oro-boton-osc)}

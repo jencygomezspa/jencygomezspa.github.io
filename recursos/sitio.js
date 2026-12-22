@@ -181,10 +181,9 @@
   /* Solo acepta el enlace oficial de inserción; admite pegar el código completo del iframe que da Google Maps */
   function mapaIncrustado(k, clase) {
     var m = String(k.mapaInsertar || "").match(/https:\/\/www\.google\.com\/maps\/embed\?[^"'\s<>]+/);
-    /* Tarjeta siempre visible; el mapa interactivo se carga solo si la persona lo pide */
-    return '<div class="mapa-tarjeta ' + clase + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>' +
-      '<p>' + esc(k.direccion) + '</p><div class="mapa-acciones"><a class="boton" href="' + esc(urlMapa(k)) + '" target="_blank" rel="noopener">Ver en Google Maps</a>' +
-      (m ? '<button type="button" class="boton linea mostrar-mapa" data-src="' + esc(m[0]) + '">Mostrar mapa aquí</button>' : "") + "</div></div>";
+    /* El mapa se muestra cargado dentro de la tarjeta, con el botón para abrir Google Maps */
+    return '<div class="mapa-tarjeta ' + clase + '">' + (m ? '<iframe class="mapa-vivo" src="' + esc(m[0]) + '" title="Mapa de ' + esc(k.direccion) + '" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>' : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>') +
+      '<p>' + esc(k.direccion) + '</p><div class="mapa-acciones"><a class="boton" href="' + esc(urlMapa(k)) + '" target="_blank" rel="noopener">Ver en Google Maps</a></div></div>';
   }
   function bloquePagos(k) {
     if (!k.pagos && !(k.tarjetas || []).length) return "";
@@ -438,7 +437,7 @@
         "<p>No vendemos ni compartimos tus datos con terceros para fines comerciales.</p>") +
       sec("4. Este sitio web", lista([
         "Los formularios de contacto y de bono regalo <b>no guardan tus datos</b>: solo preparan un mensaje que tú decides enviar desde WhatsApp. A partir de ese momento, el mensaje también queda sujeto a las condiciones de WhatsApp (Meta).",
-        "El mapa de Google Maps solo se carga si tocas «Mostrar mapa aquí»; en ese caso, Google recibe datos técnicos de tu conexión.",
+        "En la página se muestra un mapa de Google Maps; al cargarlo, Google recibe datos técnicos de tu conexión.",
         "Los pagos en línea se procesan en la plataforma de pago indicada en la página. Nunca te pediremos los datos de tu tarjeta por WhatsApp.",
         "El sitio está alojado en " + esc(v.plataformaAlojamiento || "un servicio de alojamiento web") + ", que puede registrar datos técnicos de la visita, como la dirección IP, para su funcionamiento y seguridad.",
         (c.contador && c.contador.activo ? "Para mostrar el número de visitas al pie de la página usamos el contador gratuito Abacus (abacus.jasoncameron.dev): cada visita le suma uno a un total. No guarda tu nombre ni datos de contacto, aunque, como cualquier sitio, recibe datos técnicos de la conexión. Tu navegador recuerda durante la sesión que ya fuiste contado, para no sumarte dos veces." : ""),
