@@ -58,10 +58,12 @@
       '<div class="pieza-accion"><a class="boton" target="_blank" rel="noopener" href="#">Agendar este tratamiento</a></div>' +
       '<dialog class="visor" aria-label="Pieza ampliada"><button type="button" class="visor-cerrar">Cerrar</button><img alt=""></dialog></section>';
   }
-  var relojPiezas = null;
+  var relojPiezas = [];
   function activarPiezas(raizEl, c) {
-    clearInterval(relojPiezas);
-    var s = raizEl.querySelector(".piezas"); if (!s) return;
+    relojPiezas.forEach(clearInterval); relojPiezas = [];
+    raizEl.querySelectorAll(".piezas").forEach(function (s) { activarCarrusel(s, c); });
+  }
+  function activarCarrusel(s, c) {
     var lista = listaPiezas(c, s.getAttribute("data-linea") || "faciales");
     var fs = s.querySelectorAll(".pieza"), ps = s.querySelectorAll(".punto"), bp = s.querySelector(".pausa"), n = fs.length, a = 0;
     var cta = s.querySelector(".pieza-accion a"), visor = s.querySelector(".visor"), vimg = visor.querySelector("img");
@@ -100,7 +102,7 @@
       var dx = e.changedTouches[0].clientX - x0; x0 = null;
       if (Math.abs(dx) > 45) mostrar(a + (dx < 0 ? 1 : -1));
     });
-    if (n > 1) relojPiezas = setInterval(function () { if (!parado && !sobre && !visor.open && !document.hidden) mostrar(a + 1); }, 7000);
+    if (n > 1) relojPiezas.push(setInterval(function () { if (!parado && !sobre && !visor.open && !document.hidden) mostrar(a + 1); }, 7000));
   }
 
   /* Testimonios reales de Google, copiados a mano desde el panel */
@@ -166,7 +168,7 @@
       '<p class="entrada">' + esc(i.entrada) + '</p><div class="acciones"><a class="boton" href="' + wa(c, "una cita de valoración") +
       '" target="_blank" rel="noopener">Agenda tu valoración</a><a class="boton linea" href="' + rutaPagina(c.lineas[0].id) + '">Ver tratamientos</a></div></div>' +
       '<figure class="medallon">' + AROS + '<img src="' + esc(foto(i.foto)) + '" alt="' + esc(i.fotoAlt) + '"></figure></div></section>' +
-      piezas(c) +
+      piezas(c) + piezas(c, "corporales") +
       '<section class="seccion centrado aparece"><div class="envoltura"><span class="versalitas">Lo que hacemos</span><div class="arcos">' + arcos + "</div></div></section>" +
       '<section class="valoracion aparece">' + PINCELADA + '<div class="envoltura"><h2>' + esc(i.valoracionTitulo) + '<span class="firma">' + esc(i.valoracionPregunta) +
       "</span></h2><p>" + esc(i.valoracionTexto) + "</p></div></section>" +
