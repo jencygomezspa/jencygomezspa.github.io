@@ -415,3 +415,24 @@ form.cita .diseno{display:block}
 .mapa-tarjeta .mapa-vivo{margin:0 0 .9rem;height:260px}
 .mapa-acciones .boton:not(.linea){color:#fff}
 .mapa-acciones .boton:not(.linea):hover{color:#fff;background:var(--oro-boton-osc)}
+
+/* Bono en Tienda: tarjeta arriba, pasos, medios de pago, pie */
+.bono-grid{align-items:start}
+@media (min-width:861px){.bono-vista{position:sticky;top:110px;padding-top:2.2rem}}
+.bono-carrusel{overflow:hidden;border-radius:0}
+.bc-slide{padding:2.4rem 2.2rem 3rem}
+.bono{background:transparent}
+.bono-pasos{list-style:none;margin:.2rem 0 .4rem;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;counter-reset:paso}
+.bono-pasos li{counter-increment:paso;display:grid;justify-items:center;text-align:center;gap:.45rem;font-size:.86rem;line-height:1.35;color:var(--tinta);position:relative}
+.bono-pasos li:not(:last-child)::after{content:"";position:absolute;top:24px;left:calc(50% + 32px);width:calc(100% - 64px + .8rem);border-top:1px dashed var(--oro)}
+.bp-icono{width:48px;height:48px;border:1px solid var(--oro);border-radius:50%;display:grid;place-items:center;background:var(--blanco)}
+.bp-icono svg{width:26px;height:26px;fill:none;stroke:var(--oro-texto);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.bono-pasos li>span:last-child::before{content:counter(paso) ". ";font-weight:700;color:var(--oro-texto)}
+.bono-pagos{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.4rem .5rem;font-size:.82rem;margin:-.2rem 0 0!important}
+.bono-pagos span{font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--oro-texto);font-size:.72rem;margin-right:.2rem}
+.bono-pagos b{font-weight:600;padding:.25rem .7rem;border:1px solid var(--linea);border-radius:999px;background:var(--blanco);color:var(--tinta)}
+.tienda-bono-primero .bono{padding-bottom:1rem}
+@media (max-width:480px){.bono-pasos{gap:.4rem}.bono-pasos li{font-size:.78rem}}
+.pie .envoltura.pie-legal{display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem 2.2rem;text-align:center}
+.pie-legal .visitas{display:none!important}
+.bc-slide .bono-tarjeta{box-shadow:0 8px 18px rgba(70,56,48,.15)!important}

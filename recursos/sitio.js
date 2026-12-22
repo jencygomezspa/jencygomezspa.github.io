@@ -222,6 +222,10 @@
       '<span class="bt-logo"><img src="' + esc(foto("recursos/fotos/logo.jpg")) + '" alt=""></span><span class="bt-firma">Bono regalo</span>' +
       (mini ? "" : '<b class="bt-valor">' + esc(valor) + '</b><span class="bt-para">Para: <em>alguien especial</em></span>') + "</div>";
   }
+  var PASO_ICONOS = [
+    '<svg viewBox="0 0 32 32"><rect x="5" y="9" width="22" height="15" rx="2.5"/><path d="M5 14h22M16 9v15M16 9c-2-4-7-4-6-1s6 1 6 1c2-4 7-4 6-1s-6 1-6 1"/></svg>',
+    '<svg viewBox="0 0 32 32"><path d="M16 4a12 12 0 0 0-10.4 18L4 28l6.2-1.6A12 12 0 1 0 16 4z"/><path d="M12 11c0 5 4 9 9 9l1.5-2-3-1.5-1.2 1.2c-1.6-.7-3.2-2.3-3.9-3.9l1.2-1.2L14.1 9.6z"/></svg>',
+    '<svg viewBox="0 0 32 32"><rect x="9" y="3" width="14" height="26" rx="3"/><path d="M14 25h4M12.5 14.5l2.5 2.5 4.5-5"/></svg>'];
   function bono(c) {
     var b = c.bono; if (!b || !b.activo) return "";
     var dis = (b.disenos || []).filter(function (d) { return d.activo !== false; });
@@ -238,6 +242,7 @@
         '<button type="button" class="flecha bc-flecha" data-d="1" aria-label="Diseño siguiente">›</button></div>' : "") +
         '<p class="bono-nombre" aria-live="polite">Diseño <b>' + esc(dis[0].nombre) + "</b> · " + '<span class="bc-num">1 / ' + dis.length + "</span></p></div>" +
       '<form class="cita bono-form" id="bono-form"><span class="versalitas">' + esc(b.etiqueta || "Bono regalo") + '</span><h2>' + esc(b.titulo) + ' <span class="firma">' + esc(b.tituloFirma) + "</span></h2><p>" + esc(b.texto) + "</p>" +
+      '<ol class="bono-pasos">' + (b.pasos && b.pasos.length ? b.pasos : ["Elige el diseño y el valor", "Pagas por WhatsApp", "Lo recibe en digital"]).map(function (x, n) { return '<li><span class="bp-icono" aria-hidden="true">' + PASO_ICONOS[n % 3] + "</span><span>" + esc(x) + "</span></li>"; }).join("") + "</ol>" +
       '<input type="hidden" id="bono-diseno" value="' + esc(dis[0].id) + '" data-nombre="' + esc(dis[0].nombre) + '"><p class="bono-pista">Desliza o usa las flechas para elegir el diseño de la tarjeta.</p>' +
       '<fieldset><legend>Elige el valor</legend><div class="chips">' + montos + "</div></fieldset>" +
       '<label class="bono-trat" hidden>Tratamiento <select id="bono-trat">' + trat.map(function (t) { return "<option>" + esc(t) + "</option>"; }).join("") + "</select></label>" +
@@ -245,6 +250,7 @@
       '<label>Mensaje para la tarjeta (opcional) <textarea id="bono-msj" maxlength="200"></textarea></label>' +
       '<label class="acepto"><input type="checkbox" id="bono-acepto" required> <span>Autorizo el tratamiento de mis datos para gestionar el bono, según la <a href="' + rutaPagina("privacidad") + '">Política de privacidad</a>.</span></label>' +
       '<button class="boton" type="submit">Comprar por WhatsApp</button>' +
+      ((b.mediosPago || []).length ? '<p class="bono-pagos"><span>Medios de pago</span>' + b.mediosPago.map(function (m) { return "<b>" + esc(m) + "</b>"; }).join("") + "</p>" : "") +
       ((b.condiciones || []).length ? '<ul class="bono-cond">' + b.condiciones.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "") + "</form></div></section>";
   }
   function activarBono(raizEl, c) {
@@ -479,8 +485,8 @@
       '<a class="boton" href="' + wa(c, "los productos de la tienda") + '" target="_blank" rel="noopener">Preguntar por WhatsApp</a></div>';
     return '<section class="titular">' + PINCELADA + '<div class="envoltura"><span class="versalitas">' + esc(t.nombre || "Tienda") + "</span><h1>" + esc(t.titulo || "") + '<span class="firma">' + esc(t.tituloFirma || "") +
       '</span></h1><p class="entrada">' + esc(t.entrada || "") + "</p></div></section>" +
-      '<section class="seccion" style="padding-top:1rem"><div class="envoltura">' + cuerpo +
-      '<p class="nota-tienda">Los pedidos se confirman por WhatsApp. Consulta los <a href="' + rutaPagina("terminos") + '">términos y condiciones de compra</a>.</p></div></section>' + bono(c);
+      (ps.length ? "" : bono(c)) + '<section class="seccion" style="padding-top:1rem"><div class="envoltura">' + cuerpo +
+      '<p class="nota-tienda">Los pedidos se confirman por WhatsApp. Consulta los <a href="' + rutaPagina("terminos") + '">términos y condiciones de compra</a>.</p></div></section>' + (ps.length ? bono(c) : "");
   }
   function terminos(c) {
     var t = c.tienda || {}, k = c.contacto, v = c.privacidad || {};

@@ -1352,6 +1352,15 @@
         "nombre": "Celebración",
         "activo": true
       }
+    ],
+    "mediosPago": [
+      "Tarjeta débito o crédito",
+      "Transferencia"
+    ],
+    "pasos": [
+      "Elige el diseño y el valor",
+      "Pagas por WhatsApp",
+      "Lo recibe en digital"
     ]
   }
 }
