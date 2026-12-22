@@ -450,3 +450,4 @@ form.cita .diseno{display:block}
 .pie-legal{margin-top:1.5rem}
 .carta{margin-bottom:clamp(1.8rem,3.5vw,2.6rem)}
 @media (min-width:1100px){.carta{max-width:1120px;padding:clamp(1.8rem,3vw,2.6rem) clamp(2rem,4vw,3.2rem)}.carta>ul{display:grid;grid-template-columns:1fr 1fr;column-gap:3.2rem;align-items:start}}
+@media (min-width:900px){.carta{max-width:1120px;padding:clamp(1.8rem,3vw,2.6rem) clamp(1.6rem,3.5vw,3.2rem)}.carta>ul{display:grid;grid-template-columns:1fr 1fr;column-gap:2.6rem;align-items:start}}
