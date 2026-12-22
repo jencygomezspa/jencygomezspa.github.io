@@ -200,7 +200,7 @@
     return '<footer class="pie"><div class="envoltura"><img src="' + foto("recursos/fotos/logo.jpg") + '" alt="Jency Gómez SPA, cuidado facial y corporal">' +
       "<div><h3>Visítanos</h3><p>" + esc(k.direccion) + "<br>" + esc(k.horario) + '</p>' + (actual === "contacto" ? "" : mapaIncrustado(k, "mapa-pie")) + "</div>" +
       "<div><h3>Síguenos</h3><ul>" + redes + "</ul></div></div>" +
-      '<div class="envoltura pie-legal">' + (c.bono && c.bono.activo ? '<a href="' + rutaAncla("index", "bono") + '">Bono regalo</a>' : "") + '<a href="' + rutaPagina("privacidad") + '">Política de privacidad y tratamiento de datos</a>' +
+      '<div class="envoltura pie-legal">' + (c.bono && c.bono.activo ? '<a href="' + rutaAncla("tienda", "bono") + '">Bono regalo</a>' : "") + '<a href="' + rutaPagina("privacidad") + '">Política de privacidad y tratamiento de datos</a>' +
       (c.tienda && c.tienda.activa ? '<a href="' + rutaPagina("terminos") + '">Términos y condiciones de compra</a>' : "") +
       (c.contador && c.contador.activo ? '<p class="visitas" hidden>Visitas al sitio: <b></b></p>' : "") + "</div></footer>" +
       '<a class="boton flotante" href="' + wa(c) + '" target="_blank" rel="noopener">WhatsApp</a>';
@@ -300,7 +300,7 @@
       '<figure class="medallon">' + AROS + '<img src="' + esc(foto(i.foto)) + '" alt="' + esc(i.fotoAlt) + '"></figure></div></section>' +
       piezas(c) +
       piezasCorporales(c) +
-      arcosSec + bono(c) +
+      arcosSec +
       '<section class="valoracion aparece">' + PINCELADA + '<div class="envoltura"><h2>' + esc(i.valoracionTitulo) + '<span class="firma">' + esc(i.valoracionPregunta) +
       "</span></h2><p>" + esc(i.valoracionTexto) + "</p></div></section>" +
       '<section class="seccion historia aparece"><div class="envoltura"><figure class="ventana"><img src="' + esc(foto(i.fotoLocal)) + '" alt="' + esc(i.fotoLocalAlt) + '" loading="lazy"></figure>' +
@@ -480,7 +480,7 @@
     return '<section class="titular">' + PINCELADA + '<div class="envoltura"><span class="versalitas">' + esc(t.nombre || "Tienda") + "</span><h1>" + esc(t.titulo || "") + '<span class="firma">' + esc(t.tituloFirma || "") +
       '</span></h1><p class="entrada">' + esc(t.entrada || "") + "</p></div></section>" +
       '<section class="seccion" style="padding-top:1rem"><div class="envoltura">' + cuerpo +
-      '<p class="nota-tienda">Los pedidos se confirman por WhatsApp. Consulta los <a href="' + rutaPagina("terminos") + '">términos y condiciones de compra</a>.</p></div></section>';
+      '<p class="nota-tienda">Los pedidos se confirman por WhatsApp. Consulta los <a href="' + rutaPagina("terminos") + '">términos y condiciones de compra</a>.</p></div></section>' + bono(c);
   }
   function terminos(c) {
     var t = c.tienda || {}, k = c.contacto, v = c.privacidad || {};

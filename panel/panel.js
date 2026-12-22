@@ -127,7 +127,7 @@
       ["testimonios", "Testimonios de Google", datos.testimonios.activa ? datos.testimonios.lista.length + " testimonios" : "Ocultos"],
       ["tienda", "Tienda", datos.tienda ? (datos.tienda.activa ? datos.tienda.productos.length + " productos" : "Oculta") : "Sin configurar"],
       ["promo", "Promoción", datos.promocion.activa ? "Activa ahora" : "Ninguna activa"],
-      ["bono", "Bono regalo", datos.bono && datos.bono.activo ? "Visible en el inicio" : "Oculto"],
+      ["bono", "Bono regalo", datos.bono && datos.bono.activo ? "Visible en la tienda" : "Oculto"],
       ["tratamientos", "Tratamientos y precios", "Agregar, cambiar, ocultar o quitar"],
       ["fotos", "Fotos", "Cambiar tu foto y la del spa"],
       ["contacto", "Horario y contacto", "Teléfono, dirección y redes"],
@@ -258,7 +258,7 @@
   }
   function pBono() {
     if (!datos.bono) datos.bono = { activo: false, etiqueta: "Bono regalo", titulo: "Regala", tituloFirma: "bienestar", texto: "", montos: [], condiciones: [] };
-    marco("Bono regalo", '<div class="panel-tarjeta"><p class="panel-ayuda">Aparece en el inicio, después de «Lo que hacemos», y en el pie de todas las páginas. El pedido te llega por WhatsApp.</p>' +
+    marco("Bono regalo", '<div class="panel-tarjeta"><p class="panel-ayuda">Aparece en la Tienda, debajo de los productos, y en el pie de todas las páginas. El pedido te llega por WhatsApp.</p>' +
       '<label class="panel-interruptor"><input type="checkbox" data-r="bono.activo"' + (datos.bono.activo ? " checked" : "") + "> Mostrar el bono regalo</label>" +
       campo("Título", "bono.titulo") + campo("Título en letra de firma", "bono.tituloFirma") + campo("Texto", "bono.texto", "largo") +
       '<label class="campo">Valores del bono (uno por línea)<textarea data-lista="bono.montos">' + esc((datos.bono.montos || []).join("\n")) + '</textarea><span class="panel-ayuda" style="font-weight:400">Además aparece siempre la opción «Un tratamiento».</span></label>' +
