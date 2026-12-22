@@ -255,7 +255,7 @@ form.cita textarea{min-height:90px;resize:vertical}
 }
 
 /* Tarjetas de líneas en círculo */
-.arcos{gap:2.4rem}
+.arcos{gap:3.6rem}
 .arco{flex:0 0 auto;width:min(340px,82vw);max-width:none;aspect-ratio:1/1;justify-content:center;padding:2.2rem 2.6rem;border-radius:50%;outline:1px solid var(--oro);outline-offset:9px}
 .arco p{margin:.7rem 0 1rem}
 .arco span{margin-top:0}
